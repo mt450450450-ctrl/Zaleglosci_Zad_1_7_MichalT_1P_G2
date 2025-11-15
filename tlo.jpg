@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<base href="https://guarda.pl/">
+	<link rel="canonical" href="https://guarda.pl/produkty/lustra-dekoracyjne/Lustro_Fala_Light_Green_bez_podswietlenia_LED" />
+    
+	<title>Lustro Fala Light Green bez podświetlenia LED - Lustra Dekoracyjne - Guarda</title>
+	<meta name="keywords" content="Guarda">
+	<meta name="description" content="">
+	<meta name="robots" content="index,follow">
+			
+	<meta name="google-site-verification" content="lCdaUwZB-Wq1IWs_Gi6Fh6YjNu0WOB-NmJrgmbtsnvc" />
+	<meta name="p:domain_verify" content="2dd3bf27d37773cc38f9447c7ed28704"/>
+
+
+	<link rel="stylesheet" media="screen" href="css/smoothness/jquery-ui-1.10.0.custom.min.css?1359154800">
+	<link rel="stylesheet" media="screen" href="js/fancybox/jquery.fancybox-1.3.4.css?1492601518" type="text/css">
+	<link rel="stylesheet" media="screen" href="css/fileuploader.css?1520267083" type="text/css">
+	<link rel="stylesheet" media="screen" href="css/jqueryFileTree.css?1366840800" type="text/css">
+
+
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/koszyk.css?1643035760">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/panel_klienta.css?1643037144">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/faktury.css?1643036460">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/kupony.css?1643037109">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/reklamacje.css?1643026696">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/wyceny.css?1643026707">
+	<link rel="stylesheet" media="screen" href="css/custom.css?1758031521">
+
+	<link rel="stylesheet" media="screen" href="css/custom/sklepzlustrami.css?1643035406">
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/jquery-migrate-1.0.0.js"></script>
+		<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	
+	<script>
+
+		document.addEventListener("DOMContentLoaded", function(event) {
+
+			$(".fancyboxLink").fancybox({
+		        "width": 570,
+		        "height": 480,
+		        "autoScale": false,
+		        "transitionIn": "fade",
+		        "transitionOut": "fade",
+		        "type": "iframe"
+			});	
+
+			$(".fancyboxAjax").fancybox({
+		        "autoScale": 		false,
+		        "transitionIn":		"fade",
+		        "transitionOut": 	"fade",
+				"margin": 			[0, 0, 0, 0]
+			});
+
+		});
+
+	</script>
+
+	<script src="//www.google.com/recaptcha/api.js"></script>
+	
+
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/index.css?1752758376">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/flexboxgrid.min.css?1629281367">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/custom.css?1760696472">
+	<link rel="stylesheet" href="template/sklepzlustrami/assets/css/bootstrap.css?1643035369">
+	<link rel="preconnect" href="https://fonts.gstatic.com">
+
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+	<link href="template/sklepzlustrami/assets/dependencies/splide/css/splide.min.css?1625583066" rel="stylesheet">
+	<link href="template/sklepzlustrami/assets/dependencies/aos/css/aos.css?1625583061" rel="stylesheet">
+	<link href="template/sklepzlustrami/assets/dependencies/lightbox/css/lightbox.min.css?1625583063" rel="stylesheet">
+
+	<!-- FAVICON -->
+
+	<link rel="apple-touch-icon" sizes="57x57" href="template/sklepzlustrami/assets/apple-icon-57x57.png?1625583313">
+	<link rel="apple-touch-icon" sizes="60x60" href="template/sklepzlustrami/assets/apple-icon-60x60.png?1625583313">
+	<link rel="apple-touch-icon" sizes="72x72" href="template/sklepzlustrami/assets/apple-icon-72x72.png?1625583313">
+	<link rel="apple-touch-icon" sizes="76x76" href="template/sklepzlustrami/assets/apple-icon-76x76.png?1625583313">
+	<link rel="apple-touch-icon" sizes="114x114" href="template/sklepzlustrami/assets/apple-icon-114x114.png?1625583313">
+	<link rel="apple-touch-icon" sizes="120x120" href="template/sklepzlustrami/assets/apple-icon-120x120.png?1625583313">
+	<link rel="apple-touch-icon" sizes="144x144" href="template/sklepzlustrami/assets/apple-icon-144x144.png?1625583312">
+	<link rel="apple-touch-icon" sizes="152x152" href="template/sklepzlustrami/assets/apple-icon-152x152.png?1625583312">
+	<link rel="apple-touch-icon" sizes="180x180" href="template/sklepzlustrami/assets/apple-icon-180x180.png?1625583312">
+	<link rel="icon" type="image/png" sizes="192x192"  href="template/sklepzlustrami/assets/android-icon-192x192.png?1625583312">
+	<link rel="icon" type="image/png" sizes="32x32" href="template/sklepzlustrami/assets/favicon-32x32.png?1625583312">
+	<link rel="icon" type="image/png" sizes="96x96" href="template/sklepzlustrami/assets/favicon-96x96.png?1625583312">
+	<link rel="icon" type="image/png" sizes="16x16" href="template/sklepzlustrami/assets/favicon-16x16.png?1625583311">
+	<link rel="manifest" href="template/sklepzlustrami/assets/manifest.json?1625583311">
+
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="template/sklepzlustrami/assets/ms-icon-144x144.png?1625583398">
+	<meta name="theme-color" content="#ffffff">
+
+
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() {
+		dataLayer.push(arguments);
+		}
+		gtag("consent", "default", {
+		ad_storage: "denied",
+		ad_user_data: "denied",
+		ad_personalization: "denied",
+		analytics_storage: "denied",
+		functionality_storage: "denied",
+		personalization_storage: "denied",
+		security_storage: "granted",
+		wait_for_update: 2000
+		});
+		gtag("set", "ads_data_redaction", true);
+		gtag("set", "url_passthrough", true);
+	</script>
+
+
+	<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11178476495"></script>
+	<script> window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'AW-11178476495'); </script>
+
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-M2K72T5DWT"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-M2K72T5DWT');
+	</script>
+
+
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=AW-11178476495"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+	
+	  gtag('config', 'AW-11178476495');
+	</script>
+
+	
+			<!-- Facebook Pixel Code -->
+			<script>
+				!function(f,b,e,v,n,t,s)
+				{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+				n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+				if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+				n.queue=[];t=b.createElement(e);t.async=!0;
+				t.src=v;s=b.getElementsByTagName(e)[0];
+				s.parentNode.insertBefore(t,s)}(window, document,'script',
+				'https://connect.facebook.net/en_US/fbevents.js');
+				fbq('init', '849876836577093');
+				fbq('track', 'PageView');
+			</script>
+			<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=849876836577093&ev=PageView&noscript=1" /></noscript>
+			<!-- End Facebook Pixel Code -->
+
+
+	<!-- Google Tag Manager -->
+	<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-WHH9WGX3');</script>
+	<!-- End Google Tag Manager -->
+
+	<script id="cookieyes" type="text/javascript" src="https://cdn-cookieyes.com/client_data/59a4c9980fdd3af43048f34c/script.js"></script>
+
+	<!-- Hotjar Tracking Code for -->
+	<script>
+	(function(h,o,t,j,a,r){
+	    h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+	    h._hjSettings={hjid:5249270,hjsv:6};
+	    a=o.getElementsByTagName('head')[0];
+	    r=o.createElement('script');r.async=1;
+	    r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+	    a.appendChild(r);
+	})(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+	</script>
+
+</head>
+<body class="product-page">
+
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHH9WGX3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+
+
+		<script>
+	
+		window.dataLayer = window.dataLayer || [];
+		window.dataLayer.push({
+			'pageType': 'view_item'
+		});
+	
+		</script>
+
+	<!-- Google tag (gtag.js) -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16841497243"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'AW-16841497243');
+	</script>
+
+
+<header class="main-header">
+    <div class="main-header__wrapper container">
+        <div class="main-header__element main-header__element--left">
+            <div class="main-logo">
+                <a class="main-logo__link" href="/"><img class="main-logo__image" src="template/sklepzlustrami/assets/img/logo.png?1625582414" alt="Logo Guarda" width="369" height="67"></a>
+            </div>
+            <ul class="socials unstyle">
+            	<li class="social"><a class="social__link" href="https://www.facebook.com/GuardaLustra"><img class="social__image" src="template/sklepzlustrami/assets/img/facebook.png" alt="Facebook" width="40" height="40"></a></li>				<li class="social"><a class="social__link" href="https://www.instagram.com/guardalustra/"><img class="social__image" src="template/sklepzlustrami/assets/img/instagram.png" alt="Instagram" width="40" height="40"></a></li>            </ul>
+        </div>
+        <div class="main-header__element main-header__element--right">
+            <div class="user-actions">
+            	                	<a class="user-actions__link" href="login/zaloguj">zaloguj się</a>
+                	<a class="user-actions__link" href="login/zarejestruj">zarejestruj</a>
+				            </div>
+            <div class="nav-cart-container">
+                <nav class="main-nav">
+                    <ul class="main-nav__menu unstyle">
+	          			<li class="main-nav__item dropdown"><a class="main-nav__link main-nav__link--current" href="/produkty"><h2>Kategorie</h2></a><ul class="dropdown2"><li><a href="produkty/szafki-lazienkowe-na-wymiar"><h3>Szafki łazienkowe na wymiar</h3></a></li><li><a href="produkty/lustra-podswietlane-led"><h3>Lustra z podświetleniem LED</h3></a></li><li><a href="produkty/lustra-gladkie-bez-podswietlenia-led"><h3>Lustra bez podświetlenia LED</h3></a></li><li><a href="produkty/lustra-w-nieregularnych-ksztaltach"><h3>Lustra w nieregularnych kształtach</h3></a></li><li><a href="lustra-dekoracyjne-w-ramach"><h3>Lustra w ramach</h3></a></li><li><a href="produkty/lustra-kolorowe"><h3>Lustra kolorowe</h3></a></li><li><a href="lustra-do-salonu"><h3>Lustra do salonu</h3></a></li><li><a href="lustra-do-lazienki"><h3>Lustra do łazienki</h3></a></li><li><a href="produkty/lustra-do-przedpokoju-korytarza"><h3>Lustra do przedpokoju/korytarza</h3></a></li><li><a href="lustra-do-jadalni-nad-stol"><h3>Lustra do jadalni nad stół</h3></a></li><li><a href="produkty/lustra-do-sypialni"><h3>Lustra do sypialni</h3></a></li><li><a href="produkty/lustra-z-efektem-glebi"><h3>Lustra z efektem głębi</h3></a></li><li><a href="wzornik-kolorow"><h3>Wzornik kolorów luster i ram MDF</h3></a></li><li><a href="produkty/indywidualna-wycena-produktu"><h3>Indywidualna wycena produktu</h3></a></li></ul></li><li class="main-nav__item"><a class="main-nav__link" href="https://guarda.pl/guarda-nabakowska"><h2>Guarda &amp; Nabakowska</h2></a></li><li class="main-nav__item"><a class="main-nav__link" href="bestsellery"><h2>Bestsellery</h2></a></li><li class="main-nav__item"><a class="main-nav__link" href="o-nas"><h2>O nas</h2></a></li><li class="main-nav__item"><a class="main-nav__link" href="strefa-architekta"><h2>Dla Architekta</h2></a></li><li class="main-nav__item"><a class="main-nav__link" href="kontakt"><h2>Kontakt</h2></a></li>                    </ul>
+                </nav>
+				<div class="search">
+					<div class="search-container">
+						<form action="produkty/wyszukiwarka">
+							<div class="form-group">
+								<input type="text" name="keywords" value="" id="autocomplete" placeholder="Wyszukiwarka" autocomplete="off">
+							</div>
+						</form>
+					</div>
+					<img src="template/sklepzlustrami/assets/img/icon_search.svg" alt="" class="search-button" />
+				</div>
+                <div class="cart">
+                    <a class="cart__link" href="koszyk">
+                        <div class="cart__icon">
+                            <img class="cart__icon-image" src="template/sklepzlustrami/assets/img/basket.png" alt="Koszyk" width="52" height="39"><span id="cart-quantity" class="cart__icon-quantity empty">0</span>
+                        </div>
+                        <b class="cart__total"><span id="cart-total-amount">0,00</span>zł</b>
+					</a>
+                </div>
+            </div>
+            <button id="toggle-mobile-nav" class="hamburger-nav unstyle" title="Open mobile navigation">
+            	<svg class="hamburger-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100"><path class="hamburder-icon__element hamburder-icon__element--top" d="M99,21H0V0H120A21,21,0,0,1,99,21Z"/><g class="hamburder-icon__element hamburder-icon__element--middle"><polygon points="69.91 39 0 39 0 60 63.89 60 69.91 39"/><polygon points="86.26 39 80.24 60 120 60 120 39 86.26 39"/></g><path class="hamburder-icon__element hamburder-icon__element--bottom" d="M20.8,100H120V79H0v.2A20.8,20.8,0,0,0,20.8,100Z"/></svg>
+            </button>
+        </div>
+    </div>
+</header>
+
+
+<script>
+	var searchAutocomplete = [{"value":"Lustro Corin LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/Corin_naturalny(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Corin_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Double Corin LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1_Zad_1b_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Double_Corin_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Adria LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/4_naturalne.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Adria_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Flos LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/13_zaokrrogi_na_sciane__2___3_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Flos_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gamma LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1_owal_na_sciane_neutralne(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gamma_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Arche LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/13_luk_na_sciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Arche_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Florens LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1_elipsat_na_sciane_neutralne.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Florens_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Egg LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/8_fly_sciana(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Egg_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Favo LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1_heksagon_na_sciane_neutralne.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Favo_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Icon organic 1 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/8_plama_podsw_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Icon_organic_1_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atero vertical LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/do_wyczyszczenia_wl_dot_1.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atero_vertical_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gobi z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/___1_kolo_na_sciane_na_lustro_N2__3___1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gobi_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Karo z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/13_prostokat_na_sciane_twarz__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Karo_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Bloom z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/13_zaokrrogi_na_sciane_twarz1__2_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Bloom_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Mia z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/1_owal_na_sciane_natwarz_N.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Mia_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Koba z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/13_luk_na_sciane_twarz__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Koba_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Ora z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/1_elipsa_na_sciane_na_twarz_N__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ora_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Form z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/8_fly_sciana_twarz2__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Form_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Tago z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/1_heksagon_na_sciane_na_twarz_N__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tago_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Ivy z pod\u015bwietleniem LED na twarz i na \u015bcian\u0119","description":"","image":"uploads\/1_polkole_na_sciane_natwarz_N__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ivy_z_podswietleniem_LED_na_twarz_i_na_sciane"},{"value":"Lustro Sano w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/8_kolo_C_standard_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Sano_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Sano w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/12_biel_kolo_standard_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Sano_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Sano w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/4_Zad_KOLO_Z_standard_sciana__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Sano_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Sano w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/10_miedz_kolo_standard_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Sano_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Sano w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(17).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Sano_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Garda w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/9_owal_C_standard_rama_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Garda_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Garda w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/12_biel_owal_standard_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Garda_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Garda w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/11_zloto_owal_standard_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Garda_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Garda w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/10_miedz_owal_standard_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Garda_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Garda w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/5(2).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Garda_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Dalia w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/9_elipsa_C_standard_rama_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Dalia_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Dalia w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/12_biel_elipsa_standard_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Dalia_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Dalia w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/11_zloto_elipsa_standard_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Dalia_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Dalia w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/10_miedz_elipsa_standard_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Dalia_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Dalia w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(19).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Dalia_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Torino Black LED z wstawk\u0105 z czarnego lacobelu z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie10b__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torino_Black_LED_z_wstawka_z_czarnego_lacobelu_z_podswietleniem_LED"},{"value":"Lustro Torino Gold LED z wstawk\u0105 z lustra w kolorze z\u0142ota z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie17b.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torino_Gold_LED_z_wstawka_z_lustra_w_kolorze_zlota_z_podswietleniem_LED"},{"value":"Lustro Torino Rose Gold LED z wstawk\u0105 z lustra w kolorze r\u00f3\u017cowego z\u0142ota z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie10_Mb_P.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torino_Rose_Gold_LED_z_wstawka_z_lustra_w_kolorze_rozowego_zlota_z_podswietleniem_LED"},{"value":"Lustro Torino Morena LED z wstawk\u0105 z postarzanego lustra z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie11_STARE_b.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torino_Morena_LED_z_wstawka_z_postarzanego_lustra_z_podswietleniem_LED"},{"value":"Lustro Prato Black LED z wstawk\u0105 z czarnego lacobelu z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie13c_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Prato_Black_LED_z_wstawka_z_czarnego_lacobelu_z_podswietleniem_LED"},{"value":"Lustro Prato Gold LED z wstawk\u0105 z lustra w kolorze z\u0142ota z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie16c_sciana_NOWY(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Prato_Gold_LED_z_wstawka_z_lustra_w_kolorze_zlota_z_podswietleniem_LED"},{"value":"Lustro Prato Copper LED z wstawk\u0105 z lustra w kolorze r\u00f3\u017cowego z\u0142ota z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie10c_M_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Prato_Copper_LED_z_wstawka_z_lustra_w_kolorze_rozowego_zlota_z_podswietleniem_LED"},{"value":"Lustro Prato Morena LED z wstawk\u0105 z postarzanego lustra z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie12_STARY_d.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Prato_Morena_LED_z_wstawka_z_postarzanego_lustra_z_podswietleniem_LED"},{"value":"Lustro Calabria Copper LED z wstawk\u0105 z lustra w kolorze miedzianym z pod\u015bwietleniem LED","description":"","image":"uploads\/G15_C_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Calabria_Copper_LED_z_wstawka_z_lustra_w_kolorze_miedzianym_z_podswietleniem_LED"},{"value":"Lustro Calabria Gold LED z wstawk\u0105 z lustra w kolorze z\u0142ota z pod\u015bwietleniem LED","description":"","image":"uploads\/GOLD_1owal_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Calabria_Gold_LED_z_wstawka_z_lustra_w_kolorze_zlota_z_podswietleniem_LED"},{"value":"Lustro Calabria Black LED z wstawk\u0105 z czarnego lacobelu z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie21c_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Calabria_Black_LED_z_wstawka_z_czarnego_lacobelu_z_podswietleniem_LED"},{"value":"Lustro Calabria Morena LED z wstawk\u0105 z postarzanego lustra z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie21_STARE_owal_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Calabria_Morena_LED_z_wstawka_z_postarzanego_lustra_z_podswietleniem_LED"},{"value":"Lustro Carini Black LED z wstawk\u0105 z czarnego lacobelu z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie21a_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Carini_Black_LED_z_wstawka_z_czarnego_lacobelu_z_podswietleniem_LED"},{"value":"Lustro Carini Copper LED z wstawk\u0105 z lustra w kolorze miedzianym z pod\u015bwietleniem LED","description":"","image":"uploads\/G15_D_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Carini_Copper_LED_z_wstawka_z_lustra_w_kolorze_miedzianym_z_podswietleniem_LED"},{"value":"Lustro Carini Morena LED z wstawk\u0105 z postarzanego lustra z pod\u015bwietleniem LED","description":"","image":"uploads\/zadanie20_STARE_kolo_sciana__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Carini_Morena_LED_z_wstawka_z_postarzanego_lustra_z_podswietleniem_LED"},{"value":"Lustro Carini Gold LED z wstawk\u0105 z lustra w kolorze z\u0142ota z pod\u015bwietleniem LED","description":"","image":"uploads\/GOLD_1_sciana_NOWY.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Carini_Gold_LED_z_wstawka_z_lustra_w_kolorze_zlota_z_podswietleniem_LED"},{"value":"Lustro Tamo w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/13_Zad_LUK_C_standard_sciana_POPRAWA.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tamo_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tamo w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/14_Zad_LUK_B_standard_sciana_POPRAWA.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tamo_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tamo w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/15_Zad_LUK_Z_standard_sciana_POPRAWA.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tamo_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tamo w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/10_miedz_luk_standard_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tamo_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tamo w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(25).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tamo_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tipo w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/3_Zad_FLY_C_standard_sciana_____kopia.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tipo_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tipo w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/12_biel_fly_standard_nasciane.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tipo_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tipo w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/8_fly_Z_standard_sciana__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tipo_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tipo w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/10_miedz_fly_standard_nasciane__2_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tipo_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Tipo w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(21).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Tipo_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Alma w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/14_NORMAL_Crama_sciana__2_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Alma_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Alma w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/12_biel_zaokrrogi_standard_nasciane__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Alma_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Alma w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/5_Zad_ZAOKRROGI_Z_standard_sciana__1_(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Alma_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Alma w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/8_Zad_ZAOKRROGI_M_slim_sciana__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Alma_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Alma w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(23).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Alma_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro z dowolnym wzorem pod\u015bwietlenia LED","description":"","image":"uploads\/INDYWIDUALNE.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_z_dowolnym_wzorem_podswietlenia_LED"},{"value":"Lustro Pax LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/4_2P_sciana__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Pax_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Magnus w dowolnym wymiarze z pod\u015bwietlanym ko\u0142em LED","description":"","image":"uploads\/11__2___1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Magnus_w_dowolnym_wymiarze_z_podswietlanym_kolem_LED"},{"value":"Lustro Focus w dowolnym wymiarze z pod\u015bwietlanym prostok\u0105tem LED","description":"","image":"uploads\/10__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Focus_w_dowolnym_wymiarze_z_podswietlanym_prostokatem_LED"},{"value":"Lustro Magnus Duo w dowolnym wymiarze z pod\u015bwietlanymi ko\u0142ami LED","description":"","image":"uploads\/7__2_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Magnus_Duo_w_dowolnym_wymiarze_z_podswietlanymi_kolami_LED"},{"value":"Lustro Focus Duo w dowolnym wymiarze z pod\u015bwietlanymi prostok\u0105tami LED","description":"","image":"uploads\/zadanie3.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Focus_Duo_w_dowolnym_wymiarze_z_podswietlanymi_prostokatami_LED"},{"value":"Lustro Fondi LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(75).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Fondi_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Icon organic 2 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(76).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Icon_organic_2_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Icon organic 3 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(77).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Icon_organic_3_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Icon organic 4 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(78).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Icon_organic_4_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Icon organic 5 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(79).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Icon_organic_5_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Kreon LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(80).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Kreon_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atero horizontal LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/1(81).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atero_horizontal_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Arte w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(94).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Arte_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Arte w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(95).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Arte_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Arte w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(96).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Arte_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Arte w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(97).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Arte_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ring w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(98).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ring_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ring w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(100).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ring_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ring w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/4(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ring_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ring w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(7).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ring_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ring w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/8(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Ring_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Indywidualna wycena","description":"","image":"uploads\/Wlasny_projekt_naklejki_napis_logo_WYCENA_INDYWIDUALNA_150.jfif","url":"produkty\/lustra-podswietlane-led\/Indywidualna_wycena"},{"value":"Lustro Pico w dowolnym wymiarze z pod\u015bwietlanym ko\u0142em LED","description":"","image":"uploads\/1__2_(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Pico_w_dowolnym_wymiarze_z_podswietlanym_kolem_LED"},{"value":"Lustro Wag w dowolnym wymiarze z pod\u015bwietlanym ko\u0142em LED","description":"","image":"uploads\/e(8).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Wag_w_dowolnym_wymiarze_z_podswietlanym_kolem_LED"},{"value":"Lustro Gusto no.1 Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_6a_sciana_POPRAWA3(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no_1_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no.2 Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_6b_sciana_POPRAWA3.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no_2_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Giro Copper z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_9B_sciana_POPRAWA4.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Giro_Copper_z_podswietleniem_na_sciane"},{"value":"Lustro Smoky Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SMOKY_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Smoky_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_7A_sciana_POPRAWA(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Harmony no.1 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_1Da2_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Harmony_no_1_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Harmony no.2 LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_1Db2_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Harmony_no_2_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Spectrum Graphite LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_4A_sciana_POPRAWA.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Spectrum_Graphite_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Lawa LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_2B_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Lawa_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Lawa Retro LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_2C_stare_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Lawa_Retro_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Morena LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_8B_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Morena_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Giro Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GIRO_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Giro_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Giro Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GIRO_N_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Giro_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Giro Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GIRO_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Giro_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 1 Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO_2_2_BR_sciana__2_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__1_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 2 Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO_2_1_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__2_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 1 Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO_A_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__1_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 2 Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO_OWAL_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__2_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Brown &amp; Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MODEL_7A_nowy_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Brown__amp__Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MORENA_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MORENA_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MORENA_N_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 1 Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_2_2_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__1_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 2 Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_2_1_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__2_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 1 Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_B_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__1_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 2 Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_A_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__2_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Smoky Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SMOKY_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Smoky_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Smoky Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SMOKY_N_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Smoky_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Spectrum Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SPECTRUM__N_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Spectrum_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Spectrum Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SPECTRUM_BR_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Spectrum_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Spectrum Gold LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SPECTRUM_Z_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Spectrum_Gold_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Giro Black z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GIRO_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Giro_Black_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 1 Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO2_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__1_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 2 Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO_OWAL_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__2_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MORENA_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MORENA_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 1 Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_2_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__1_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 2 Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA1_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__2_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 1 Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA2_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__1_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 2 Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_1_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__2_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Smoky Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SMOKY_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Smoky_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Smoky Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SMOKY_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Smoky_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Spectrum Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SPECTRUM_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Spectrum_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Black LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/Torus_C_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Black_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/TORUS_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Spectrum Copper LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SPECTRUM_M_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Spectrum_Copper_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atero z pod\u015bwietleniem LED z szafk\u0105 \u0142azienkow\u0105 na wymiar","description":"","image":"uploads\/b_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atero_z_podswietleniem_LED_z_szafka_lazienkowa_na_wymiar"},{"value":"Lustro Smoky Graphite LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/SMOKY_G_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Smoky_Graphite_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Giro Graphite LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GIRO_G_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Giro_Graphite_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Atlas Graphite LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/MORENA_G_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Atlas_Graphite_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Graphite LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/TORUS_G_sciana.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Graphite_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Gusto no. 2 Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/GUSTO_OWAL_N_sciana__1_(1).jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Gusto_no__2_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Opera no. 2 Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/OPERA_1_N_sciana__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Opera_no__2_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Blue LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/TORUS_N_sciana_P__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Blue_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Torus Brown LED z pod\u015bwietleniem na \u015bcian\u0119","description":"","image":"uploads\/TORUS_BR_scianaP__1_.jpg","url":"produkty\/lustra-podswietlane-led\/Lustro_Torus_Brown_LED_z_podswietleniem_na_sciane"},{"value":"Lustro Argo w metalowej ramie","description":"","image":"uploads\/AdobeStock_392135702.jpg","url":"produkty\/lustra-loft\/Lustro_Argo_w_metalowej_ramie"},{"value":"Lustro Argo LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/AdobeStock_382715474.jpg","url":"produkty\/lustra-loft\/Lustro_Argo_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Tess w metalowej ramie","description":"","image":"uploads\/G2_wydluzona_ramka.jpg","url":"produkty\/lustra-loft\/Lustro_Tess_w_metalowej_ramie"},{"value":"Lustro Nox w metalowej ramie","description":"","image":"uploads\/G5_C_wydluzona_ramka.jpg","url":"produkty\/lustra-loft\/Lustro_Nox_w_metalowej_ramie"},{"value":"Lustro Nox LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/G5_C_wydluzona_ramka_sciana.jpg","url":"produkty\/lustra-loft\/Lustro_Nox_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Mivo w metalowej ramie","description":"","image":"uploads\/AdobeStock_347394970__7_.jpg","url":"produkty\/lustra-loft\/Lustro_Mivo_w_metalowej_ramie"},{"value":"Lustro Moss w metalowej ramie","description":"","image":"uploads\/6__2_.jpg","url":"produkty\/lustra-loft\/Lustro_Moss_w_metalowej_ramie"},{"value":"Lustro Lykke w metalowej ramie","description":"","image":"uploads\/AdobeStock_396884940(1).jpg","url":"produkty\/lustra-loft\/Lustro_Lykke_w_metalowej_ramie"},{"value":"Lustro Tess LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/G2_wydluzona_ramka_sciana.jpg","url":"produkty\/lustra-loft\/Lustro_Tess_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Lykke LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/G10_podswietlenie__1_.jpg","url":"produkty\/lustra-loft\/Lustro_Lykke_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Milo w metalowej ramie","description":"","image":"uploads\/G6_C_wydluzona_ramka1.jpg","url":"produkty\/lustra-loft\/Lustro_Milo_w_metalowej_ramie"},{"value":"Lustro Milo LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/G6_C_wydluzona_ramka_sciana1.jpg","url":"produkty\/lustra-loft\/Lustro_Milo_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Moss LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/G6_podswietlenie.jpg","url":"produkty\/lustra-loft\/Lustro_Moss_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Mivo LED w metalowej ramie z pod\u015bwietleniem LED","description":"","image":"uploads\/G5_podswietlenie__1_.jpg","url":"produkty\/lustra-loft\/Lustro_Mivo_LED_w_metalowej_ramie_z_podswietleniem_LED"},{"value":"Lustro Sano w czarnej ramie MDF","description":"","image":"uploads\/urban_jungle(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Sano_w_czarnej_ramie_MDF"},{"value":"Lustro Sano w bia\u0142ej ramie MDF","description":"","image":"uploads\/12_biel_kolo_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Sano_w_bialej_ramie_MDF"},{"value":"Lustro Sano w z\u0142otej ramie MDF","description":"","image":"uploads\/4_Zad_KOLO_Z_standard__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Sano_w_zlotej_ramie_MDF"},{"value":"Lustro Sano w miedzianej ramie MDF","description":"","image":"uploads\/10_miedz_kolo_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Sano_w_miedzianej_ramie_MDF"},{"value":"Lustro Sano w srebrnej ramie MDF","description":"","image":"uploads\/1(16).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Sano_w_srebrnej_ramie_MDF"},{"value":"Lustro Garda w bia\u0142ej ramie MDF","description":"","image":"uploads\/12_biel_owal_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Garda_w_bialej_ramie_MDF"},{"value":"Lustro Garda w czarnej ramie MDF","description":"","image":"uploads\/9_owal_C_standard_rama.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Garda_w_czarnej_ramie_MDF"},{"value":"Lustro Garda w z\u0142otej ramie MDF","description":"","image":"uploads\/11_zloto_owal_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Garda_w_zlotej_ramie_MDF"},{"value":"Lustro Garda w miedzianej ramie MDF","description":"","image":"uploads\/10_miedz_owal_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Garda_w_miedzianej_ramie_MDF"},{"value":"Lustro Garda w srebrnej ramie MDF","description":"","image":"uploads\/5(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Garda_w_srebrnej_ramie_MDF"},{"value":"Lustro Dalia w czarnej ramie MDF","description":"","image":"uploads\/ELIPSA_C_2___1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Dalia_w_czarnej_ramie_MDF"},{"value":"Lustro Dalia w bia\u0142ej ramie MDF","description":"","image":"uploads\/1_elipsa_rama_biala.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Dalia_w_bialej_ramie_MDF"},{"value":"Lustro Dalia w z\u0142otej ramie MDF","description":"","image":"uploads\/11_zloto_elipsa_standard(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Dalia_w_zlotej_ramie_MDF"},{"value":"Lustro Dalia w miedzianej ramie MDF","description":"","image":"uploads\/1_elipsa_rama_miedz.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Dalia_w_miedzianej_ramie_MDF"},{"value":"Lustro Dalia w srebrnej ramie MDF","description":"","image":"uploads\/1(18).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Dalia_w_srebrnej_ramie_MDF"},{"value":"Lustro Tamo w czarnej ramie MDF","description":"","image":"uploads\/9_polowal_C_standard_rama.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tamo_w_czarnej_ramie_MDF"},{"value":"Lustro Tamo w bia\u0142ej ramie MDF","description":"","image":"uploads\/12_biel_luk_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tamo_w_bialej_ramie_MDF"},{"value":"Lustro Tamo w z\u0142otej ramie MDF","description":"","image":"uploads\/11_zloto_luk_standard(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tamo_w_zlotej_ramie_MDF"},{"value":"Lustro Tamo w miedzianej ramie MDF","description":"","image":"uploads\/10_miedz_luk_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tamo_w_miedzianej_ramie_MDF"},{"value":"Lustro Tamo w srebrnej ramie MDF","description":"","image":"uploads\/1(24).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tamo_w_srebrnej_ramie_MDF"},{"value":"Lustro Tipo w czarnej ramie MDF","description":"","image":"uploads\/8_fly_Crama.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tipo_w_czarnej_ramie_MDF"},{"value":"Lustro Tipo w bia\u0142ej ramie MDF","description":"","image":"uploads\/12_biel_fly_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tipo_w_bialej_ramie_MDF"},{"value":"Lustro Tipo w z\u0142otej ramie MDF","description":"","image":"uploads\/11_zloto_fly_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tipo_w_zlotej_ramie_MDF"},{"value":"Lustro Tipo w miedzianej ramie MDF","description":"","image":"uploads\/10_miedz_fly_standar.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tipo_w_miedzianej_ramie_MDF"},{"value":"Lustro Tipo w srebrnej ramie MDF","description":"","image":"uploads\/1(20).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Tipo_w_srebrnej_ramie_MDF"},{"value":"Lustro Alma w czarnej ramie MDF","description":"","image":"uploads\/14_NORMAL_Crama.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Alma_w_czarnej_ramie_MDF"},{"value":"Lustro Alma w bia\u0142ej ramie MDF","description":"","image":"uploads\/12_biel_zaokrrogi_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Alma_w_bialej_ramie_MDF"},{"value":"Lustro Alma w z\u0142otej ramie MDF","description":"","image":"uploads\/5_Zad_ZAOKRROGI_Z_standard__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Alma_w_zlotej_ramie_MDF"},{"value":"Lustro Alma w miedzianej ramie MDF","description":"","image":"uploads\/10_miedz_zaokrrogi_standard.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Alma_w_miedzianej_ramie_MDF"},{"value":"Lustro Alma w srebrnej ramie MDF","description":"","image":"uploads\/1(22).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Alma_w_srebrnej_ramie_MDF"},{"value":"Lustro Torino Black z wstawk\u0105 z czarnego lacobelu","description":"","image":"uploads\/zadanie10a__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torino_Black_z_wstawka_z_czarnego_lacobelu"},{"value":"Lustro Torino White z wstawk\u0105 z bia\u0142ego lacobelu","description":"","image":"uploads\/zadanie17aa_bialy.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torino_White_z_wstawka_z_bialego_lacobelu"},{"value":"Lustro Torino Gold z wstawk\u0105 z lustra w kolorze z\u0142ota","description":"","image":"uploads\/zadanie16a__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torino_Gold_z_wstawka_z_lustra_w_kolorze_zlota"},{"value":"Lustro Torino Rose Gold z wstawk\u0105 z lustra w kolorze r\u00f3\u017cowego z\u0142ota","description":"","image":"uploads\/zadanie10_Ma_P.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torino_Rose_Gold_z_wstawka_z_lustra_w_kolorze_rozowego_zlota"},{"value":"Lustro Torino Morena z wstawk\u0105 z postarzanego lustra","description":"","image":"uploads\/zadanie11_STARE_a.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torino_Morena_z_wstawka_z_postarzanego_lustra"},{"value":"Lustro Prato Black z wstawk\u0105 z czarnego lacobelu","description":"","image":"uploads\/zadanie13c_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Prato_Black_z_wstawka_z_czarnego_lacobelu"},{"value":"Lustro Prato Gold z wstawk\u0105 z lustra w kolorze z\u0142ota","description":"","image":"uploads\/zadanie16c_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Prato_Gold_z_wstawka_z_lustra_w_kolorze_zlota"},{"value":"Lustro Prato White z wstawk\u0105 z bia\u0142ego lacobelu","description":"","image":"uploads\/zadanie17ca_bialy.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Prato_White_z_wstawka_z_bialego_lacobelu"},{"value":"Lustro Calabria Black z wstawk\u0105 z czarnego lacobelu","description":"","image":"uploads\/zadanie21c_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Calabria_Black_z_wstawka_z_czarnego_lacobelu"},{"value":"Lustro Calabria White z wstawk\u0105 z bia\u0142ego lacobelu","description":"","image":"uploads\/zadanie21c_bialy__3___1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Calabria_White_z_wstawka_z_bialego_lacobelu"},{"value":"Lustro Calabria Gold z wstawk\u0105 z lustra w kolorze z\u0142ota","description":"","image":"uploads\/GOLD_1owal_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Calabria_Gold_z_wstawka_z_lustra_w_kolorze_zlota"},{"value":"Lustro Calabria Copper z wstawk\u0105 z lustra w kolorze miedzianym","description":"","image":"uploads\/G15_C_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Calabria_Copper_z_wstawka_z_lustra_w_kolorze_miedzianym"},{"value":"Lustro Calabria Morena z wstawk\u0105 z postarzanego lustra","description":"","image":"uploads\/zadanie20_STARE_owal.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Calabria_Morena_z_wstawka_z_postarzanego_lustra"},{"value":"Lustro Prato Copper z wstawk\u0105 z lustra w kolorze miedzianym","description":"","image":"uploads\/zadanie10c_M_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Prato_Copper_z_wstawka_z_lustra_w_kolorze_miedzianym"},{"value":"Lustro Prato Morena z wstawk\u0105 z postarzanego lustra","description":"","image":"uploads\/zadanie12_STARY_c.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Prato_Morena_z_wstawka_z_postarzanego_lustra"},{"value":"Lustro Carini Black z wstawk\u0105 z czarnego lacobelu","description":"","image":"uploads\/zadanie21a_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Carini_Black_z_wstawka_z_czarnego_lacobelu"},{"value":"Lustro Carini White z wstawk\u0105 z bia\u0142ego lacobelu","description":"","image":"uploads\/zadanie21a_bialy.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Carini_White_z_wstawka_z_bialego_lacobelu"},{"value":"Lustro Carini Copper z wstawk\u0105 z lustra w kolorze r\u00f3\u017cowego z\u0142ota","description":"","image":"uploads\/zadanie21a_M_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Carini_Copper_z_wstawka_z_lustra_w_kolorze_rozowego_zlota"},{"value":"Lustro Carini Morena z wstawk\u0105 z postarzanego lustra","description":"","image":"uploads\/zadanie21_STARE_kolo.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Carini_Morena_z_wstawka_z_postarzanego_lustra"},{"value":"Lustro Carini Gold z wstawk\u0105 z lustra w kolorze z\u0142ota","description":"","image":"uploads\/GOLD_1_NOWY.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Carini_Gold_z_wstawka_z_lustra_w_kolorze_zlota"},{"value":"Sienna Black","description":"","image":"uploads\/8_1T_C.jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Black"},{"value":"Sienna Black LED","description":"","image":"uploads\/8_1T_C_sciana__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Black_LED"},{"value":"Sienna Morena","description":"","image":"uploads\/ee.jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Morena"},{"value":"Sienna Morena LED","description":"","image":"uploads\/jj.jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Morena_LED"},{"value":"Sienna Copper","description":"","image":"uploads\/a.jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Copper"},{"value":"Sienna Copper LED","description":"","image":"uploads\/1(1).jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Copper_LED"},{"value":"Sienna Gold","description":"","image":"uploads\/a(1).jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Gold"},{"value":"Sienna Gold LED","description":"","image":"uploads\/1(2).jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_Gold_LED"},{"value":"Sienna White","description":"","image":"uploads\/1(3).jpg","url":"produkty\/lustra-dekoracyjne\/Sienna_White"},{"value":"Lustro Koma Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(4).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Koma_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Koma Gold LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/d.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Koma_Gold_LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Koma White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/a(2).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Koma_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Koma Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/a(3).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Koma_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Cilio Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/d(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Cilio_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Cilio Gold LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/a(4).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Cilio_Gold_LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Cilio White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/dd.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Cilio_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Cilio Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/a(5).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Cilio_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Duplo Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(5).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Duplo_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Duplo Gold LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/5.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Duplo_Gold_LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Duplo White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(7).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Duplo_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Duplo Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(8).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Duplo_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Ferro Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(9).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ferro_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Ferro Gold LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(10).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ferro_Gold_LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Ferro White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(11).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ferro_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Ferro Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(12).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ferro_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Talia Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(13).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Talia_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Talia Gold LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(14).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Talia_Gold_LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Talia White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/ff.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Talia_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Talia Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1(15).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Talia_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Amber Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/cc.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Amber_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Amber Gold  LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/c.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Amber_Gold__LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Amber White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/dd(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Amber_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Amber Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/2(2).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Amber_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Mona w czarnej ramie MDF","description":"","image":"uploads\/1(26).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_czarnej_ramie_MDF"},{"value":"Lustro Mona w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(27).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Mona w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(28).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_bialej_ramie_MDF"},{"value":"Lustro Mona w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/4.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Mona w miedzianej ramie MDF","description":"","image":"uploads\/1(29).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_miedzianej_ramie_MDF"},{"value":"Lustro Mona w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(30).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Mona w z\u0142otej ramie MDF","description":"","image":"uploads\/1(31).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_zlotej_ramie_MDF"},{"value":"Lustro Mona w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(32).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Mona w srebrnej ramie MDF","description":"","image":"uploads\/2(8).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_srebrnej_ramie_MDF"},{"value":"Lustro Mona w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(9).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Mona_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Flex w czarnej ramie MDF","description":"","image":"uploads\/1(33).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_czarnej_ramie_MDF"},{"value":"Lustro Flex w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(34).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Flex w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(35).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_bialej_ramie_MDF"},{"value":"Lustro Flex w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(36).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Flex w miedzianej ramie MDF","description":"","image":"uploads\/1(37).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_miedzianej_ramie_MDF"},{"value":"Lustro Flex w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(38).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Flex w z\u0142otej ramie MDF","description":"","image":"uploads\/1(39).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_zlotej_ramie_MDF"},{"value":"Lustro Flex w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(40).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Flex w srebrnej ramie MDF","description":"","image":"uploads\/3.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_srebrnej_ramie_MDF"},{"value":"Lustro Flex w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(11).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flex_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Celine w czarnej ramie MDF","description":"","image":"uploads\/1(41).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_czarnej_ramie_MDF"},{"value":"Lustro Celine w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(42).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Celine w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(43).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_bialej_ramie_MDF"},{"value":"Lustro Celine w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(44).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Celine w miedzianej ramie MDF","description":"","image":"uploads\/1(45).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_miedzianej_ramie_MDF"},{"value":"Lustro Celine w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(46).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Celine w z\u0142otej ramie MDF","description":"","image":"uploads\/1(47).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_zlotej_ramie_MDF"},{"value":"Lustro Celine w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(48).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Celine w srebrnej ramie MDF","description":"","image":"uploads\/2(12).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_srebrnej_ramie_MDF"},{"value":"Lustro Celine w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(13).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Celine_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Blossom w czarnej ramie MDF","description":"","image":"uploads\/1(49).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_czarnej_ramie_MDF"},{"value":"Lustro Blossom w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(50).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Blossom w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(51).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_bialej_ramie_MDF"},{"value":"Lustro Blossom w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(52).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Blossom w miedzianej ramie MDF","description":"","image":"uploads\/1(53).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_miedzianej_ramie_MDF"},{"value":"Lustro Blossom w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(54).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Blossom w z\u0142otej ramie MDF","description":"","image":"uploads\/1(55).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_zlotej_ramie_MDF"},{"value":"Lustro Blossom w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(56).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Blossom w srebrnej ramie MDF","description":"","image":"uploads\/2(14).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_srebrnej_ramie_MDF"},{"value":"Lustro Blossom w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(15).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Blossom_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Aida w czarnej ramie MDF","description":"","image":"uploads\/1(57).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_czarnej_ramie_MDF"},{"value":"Lustro Aida w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(58).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Aida w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(59).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_bialej_ramie_MDF"},{"value":"Lustro Aida w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(60).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Aida w miedzianej ramie MDF","description":"","image":"uploads\/1(61).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_miedzianej_ramie_MDF"},{"value":"Lustro Aida w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(62).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Aida w z\u0142otej ramie MDF","description":"","image":"uploads\/1(63).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_zlotej_ramie_MDF"},{"value":"Lustro Aida w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(64).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Aida w srebrnej ramie MDF","description":"","image":"uploads\/2(16).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_srebrnej_ramie_MDF"},{"value":"Lustro Aida w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(17).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aida_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa horizontal w czarnej ramie MDF","description":"","image":"uploads\/1(65).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_czarnej_ramie_MDF"},{"value":"Lustro Musa horizontal w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(67).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa horizontal w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(68).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_bialej_ramie_MDF"},{"value":"Lustro Musa horizontal w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(69).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa horizontal w miedzianej ramie MDF","description":"","image":"uploads\/1(70).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_miedzianej_ramie_MDF"},{"value":"Lustro Musa horizontal w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(71).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa horizontal w z\u0142otej ramie MDF","description":"","image":"uploads\/1(72).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_zlotej_ramie_MDF"},{"value":"Lustro Musa horizontal w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1(74).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa horizontal w srebrnej ramie MDF","description":"","image":"uploads\/2(18).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_srebrnej_ramie_MDF"},{"value":"Lustro Musa horizontal w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(19).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_horizontal_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Arte w bia\u0142ej ramie MDF","description":"","image":"uploads\/1(90).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Arte_w_bialej_ramie_MDF"},{"value":"Lustro Arte w czarnej ramie MDF","description":"","image":"uploads\/1(91).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Arte_w_czarnej_ramie_MDF"},{"value":"Lustro Arte w z\u0142otej ramie MDF","description":"","image":"uploads\/1(92).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Arte_w_zlotej_ramie_MDF"},{"value":"Lustro Arte w miedzianej ramie MDF","description":"","image":"uploads\/1(93).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Arte_w_miedzianej_ramie_MDF"},{"value":"Lustro Ring w bia\u0142ej ramie MDF","description":"","image":"uploads\/6.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ring_w_bialej_ramie_MDF"},{"value":"Lustro Ring w czarnej ramie MDF","description":"","image":"uploads\/1(99).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ring_w_czarnej_ramie_MDF"},{"value":"Lustro Ring w z\u0142otej ramie MDF","description":"","image":"uploads\/2(4).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ring_w_zlotej_ramie_MDF"},{"value":"Lustro Ring w srebrnej ramie MDF","description":"","image":"uploads\/2(6).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ring_w_srebrnej_ramie_MDF"},{"value":"Lustro Ring w miedzianej ramie MDF","description":"","image":"uploads\/8.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ring_w_miedzianej_ramie_MDF"},{"value":"Lustro Musa vertical w bia\u0142ej ramie MDF","description":"","image":"uploads\/2(20).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical_w_bialej_ramie_MDF"},{"value":"Lustro Musa vertical w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(21).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa vertical w czarnej ramie MDF","description":"","image":"uploads\/g.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical_w_czarnej_ramie_MDF"},{"value":"Lustro Musa vertical  w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(22).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical__w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa vertical w miedzianej ramie MDF","description":"","image":"uploads\/2(23).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical_w_miedzianej_ramie_MDF"},{"value":"Lustro Musa vertical  w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(24).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical__w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Musa vertical w z\u0142otej ramie MDF","description":"","image":"uploads\/2(25).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical_w_zlotej_ramie_MDF"},{"value":"Lustro Musa vertical w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/2(26).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Musa_vertical_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel ko\u0142o w czarnej ramie MDF","description":"","image":"uploads\/1__4_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_czarnej_ramie_MDF"},{"value":"Lustro Ravel ko\u0142o w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__7_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel ko\u0142o w bia\u0142ej ramie MDF","description":"","image":"uploads\/1__5_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_bialej_ramie_MDF"},{"value":"Lustro Ravel ko\u0142o w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__8_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel ko\u0142o w miedzianej ramie MDF","description":"","image":"uploads\/dw3.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_miedzianej_ramie_MDF"},{"value":"Lustro Ravel ko\u0142o w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/dw4.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel ko\u0142o w z\u0142otej ramie MDF","description":"","image":"uploads\/a__3_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_zlotej_ramie_MDF"},{"value":"Lustro Ravel ko\u0142o w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__10_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel ko\u0142o w srebrnej ramie MDF","description":"","image":"uploads\/a__4_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_srebrnej_ramie_MDF"},{"value":"Lustro Ravel ko\u0142o w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__11_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_kolo_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel owal w czarnej ramie MDF","description":"","image":"uploads\/1__12_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_czarnej_ramie_MDF"},{"value":"Lustro Ravel owal w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__17_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel owal w bia\u0142ej ramie MDF","description":"","image":"uploads\/1__29_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_bialej_ramie_MDF"},{"value":"Lustro Ravel owal w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__18_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel owal w miedzianej ramie MDF","description":"","image":"uploads\/1__14_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_miedzianej_ramie_MDF"},{"value":"Lustro Ravel owal w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__19_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel owal w z\u0142otej ramie MDF","description":"","image":"uploads\/dwa.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_zlotej_ramie_MDF"},{"value":"Lustro Ravel owal w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__20_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel owal w srebrnej ramie MDF","description":"","image":"uploads\/1__16_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_srebrnej_ramie_MDF"},{"value":"Lustro Ravel owal w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__21_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_owal_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w czarnej ramie MDF","description":"","image":"uploads\/1__22_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_czarnej_ramie_MDF"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__27_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w bia\u0142ej ramie MDF","description":"","image":"uploads\/1__23_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_bialej_ramie_MDF"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__28_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w miedzianej ramie MDF","description":"","image":"uploads\/2__15_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_miedzianej_ramie_MDF"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__30_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w z\u0142otej ramie MDF","description":"","image":"uploads\/1__25_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_zlotej_ramie_MDF"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__31_(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w srebrnej ramie MDF","description":"","image":"uploads\/1__26_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_srebrnej_ramie_MDF"},{"value":"Lustro Ravel o zaokr\u0105glonych rogach w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__32_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_o_zaokraglonych_rogach_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel \u0142uk w czarnej ramie MDF","description":"","image":"uploads\/1__33_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_czarnej_ramie_MDF"},{"value":"Lustro Ravel \u0142uk w czarnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__34_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_czarnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel \u0142uk w bia\u0142ej ramie MDF","description":"","image":"uploads\/1__35_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_bialej_ramie_MDF"},{"value":"Lustro Ravel \u0142uk w bia\u0142ej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__36_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_bialej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel \u0142uk w miedzianej ramie MDF","description":"","image":"uploads\/1__37_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_miedzianej_ramie_MDF"},{"value":"Lustro Ravel \u0142uk w miedzianej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__38_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_miedzianej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel \u0142uk w z\u0142otej ramie MDF","description":"","image":"uploads\/1__39_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_zlotej_ramie_MDF"},{"value":"Lustro Ravel \u0142uk w z\u0142otej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__40_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_zlotej_ramie_MDF_z_podswietleniem_LED"},{"value":"Lustro Ravel \u0142uk w srebrnej ramie MDF","description":"","image":"uploads\/1__41_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_srebrnej_ramie_MDF"},{"value":"Lustro Ravel \u0142uk w srebrnej ramie MDF z pod\u015bwietleniem LED","description":"","image":"uploads\/1__42_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Ravel_luk_w_srebrnej_ramie_MDF_z_podswietleniem_LED"},{"value":"Wzornik kolor\u00f3w luster i ram MDF","description":"","image":"uploads\/20241025_101022.jpg","url":"produkty\/lustra-dekoracyjne\/Wzornik_kolorow_luster_i_ram_MDF"},{"value":"Lustro Moak bez pod\u015bwietlenia","description":"","image":"uploads\/MODEL_3A(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Moak_bez_podswietlenia"},{"value":"Lustro Gusto no. 1  Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_6a_POPRAWA3.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no__1__Black_bez_podswietlenia_LED"},{"value":"Lustro Gusto no. 2 Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_6b_POPRAWA3.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no__2_Black_bez_podswietlenia_LED"},{"value":"Lustro Giro Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_9A_POPRAWA3__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Giro_Copper_bez_podswietlenia_LED"},{"value":"Lustro Smoky Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/SMOKY_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smoky_Brown_bez_podswietlenia_LED"},{"value":"Lustro Torus Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/___MODEL_7A_nowy2.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Gold_bez_podswietlenia_LED"},{"value":"Lustro Spectrum Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/SPECTRUM_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Spectrum_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Lawa Retro bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_2C_stare.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Lawa_Retro_bez_podswietlenia_LED"},{"value":"Lustro Atlas Morena bez pod\u015bwietlenia LED","description":"","image":"uploads\/morena.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Morena_bez_podswietlenia_LED"},{"value":"Lustro Giro Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/GIRO_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Giro_Brown_bez_podswietlenia_LED"},{"value":"Lustro Giro Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/GIRO_N.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Giro_Blue_bez_podswietlenia_LED"},{"value":"Lustro Giro Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/GIRO_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Giro_Gold_bez_podswietlenia_LED"},{"value":"Lustro Gusto no.1 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO_2_2_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no_1_Brown_bez_podswietlenia_LED"},{"value":"Lustro Gusto no.2 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO_2_1_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no_2_Brown_bez_podswietlenia_LED"},{"value":"Lustro Gusto  no.1 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO_A_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto__no_1_Gold_bez_podswietlenia_LED"},{"value":"Lustro Gusto no.2 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO_OWAL_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no_2_Gold_bez_podswietlenia_LED"},{"value":"Lustro Torus Brown &amp; Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_7A_nowy__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Brown__amp__Gold_bez_podswietlenia_LED"},{"value":"Lustro Atlas Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/MORENA__Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Gold_bez_podswietlenia_LED"},{"value":"Lustro Atlas Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/MORENA_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Brown_bez_podswietlenia_LED"},{"value":"Lustro Atlas Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/MORENA_N.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Blue_bez_podswietlenia_LED"},{"value":"Lustro Opera no.1 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_2_2_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_1_Brown_bez_podswietlenia_LED"},{"value":"Lustro Opera no.2 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_2_1_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_2_Brown_bez_podswietlenia_LED"},{"value":"Lustro Opera no.1 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_B_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_1_Gold_bez_podswietlenia_LED"},{"value":"Lustro Opera no.2 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_A_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_2_Gold_bez_podswietlenia_LED"},{"value":"Lustro Smoky Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/SMOKY__Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smoky_Gold_bez_podswietlenia_LED"},{"value":"Lustro Smoky Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/SMOKY_N.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smoky_Blue_bez_podswietlenia_LED"},{"value":"Lustro Spectrum Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/SPECTRUM__N.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Spectrum_Blue_bez_podswietlenia_LED"},{"value":"Lustro Spectrum Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/SPECTRUM_BR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Spectrum_Brown_bez_podswietlenia_LED"},{"value":"Lustro Spectrum Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/SPECTRUM_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Spectrum_Gold_bez_podswietlenia_LED"},{"value":"Lustro Giro Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/GIRO_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Giro_Black_bez_podswietlenia_LED"},{"value":"Lustro Gusto no.1 Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO2_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no_1_Copper_bez_podswietlenia_LED"},{"value":"Lustro Gusto no.2 Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO_OWAL_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no_2_Copper_bez_podswietlenia_LED"},{"value":"Lustro Atlas Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/MORENA_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Black_bez_podswietlenia_LED"},{"value":"Lustro Atlas Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/MORENA_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Copper_bez_podswietlenia_LED"},{"value":"Lustro Opera no.1 Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_2_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_1_Black_bez_podswietlenia_LED"},{"value":"Lustro Opera no.2 Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA1_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_2_Black_bez_podswietlenia_LED"},{"value":"Lustro Opera no.1 Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA2_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_1_Copper_bez_podswietlenia_LED"},{"value":"Lustro Opera no.2 Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_1_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_2_Copper_bez_podswietlenia_LED"},{"value":"Lustro Smoky Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/SMOKY_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smoky_Black_bez_podswietlenia_LED"},{"value":"Lustro Smoky Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/SMOKY_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smoky_Copper_bez_podswietlenia_LED"},{"value":"Lustro Spectrum Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/SPECTRUM_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Spectrum_Black_bez_podswietlenia_LED"},{"value":"Lustro Torus Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/Torus_C.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Black_bez_podswietlenia_LED"},{"value":"Lustro Torus Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/TORUS_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Copper_bez_podswietlenia_LED"},{"value":"Lustro Spectrum Copper bez pod\u015bwietlenia LED","description":"","image":"uploads\/SPECTRUM_M.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Spectrum_Copper_bez_podswietlenia_LED"},{"value":"Lustro w ramie MDF w dowolnym kolorz RAL lub NCS","description":"","image":"uploads\/AdobeStock_630446142__3_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_w_ramie_MDF_w_dowolnym_kolorz_RAL_lub_NCS"},{"value":"Lustro Smoky Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/SMOKY_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smoky_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Giro Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/GIRO_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Giro_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Atlas Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/MORENA_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Atlas_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Torus Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/TORUS_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Opera no.1 Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_2_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_1_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Opera no.2 Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_1_G.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_2_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Fala White bez pod\u015bwietlenia LED","description":"","image":"uploads\/FALA_B.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Fala_White_bez_podswietlenia_LED"},{"value":"Lustro Fala Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/2_FALA_Cp.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Fala_Black_bez_podswietlenia_LED"},{"value":"Lustro Fala Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/FALA_Z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Fala_Gold_bez_podswietlenia_LED"},{"value":"Lustro Fala Light Green bez pod\u015bwietlenia LED","description":"","image":"uploads\/FALA_Zielona.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Fala_Light_Green_bez_podswietlenia_LED"},{"value":"Lustro Fala Peach Fuzz bez pod\u015bwietlenia LED","description":"","image":"uploads\/FALA_Pomaranzowa.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Fala_Peach_Fuzz_bez_podswietlenia_LED"},{"value":"Lustro Opera no.2 Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/OPERA_1_N__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Opera_no_2_Blue_bez_podswietlenia_LED"},{"value":"Lustro Gusto no.2 Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/GUSTO_OWAL_N__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Gusto_no_2_Blue_bez_podswietlenia_LED"},{"value":"Lustro Torus Blue bez pod\u015bwietlenia LED","description":"","image":"uploads\/TORUS_N_P__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Blue_bez_podswietlenia_LED"},{"value":"Lustro Torus Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/TORUS_BR_P__1_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Torus_Brown_bez_podswietlenia_LED"},{"value":"Lustro Softo Black LED w czarnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1_KSZT_PROST_C_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Softo_Black_LED_w_czarnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Softo White LED w bia\u0142ej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1_KSZT_PROST_B_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Softo_White_LED_w_bialej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Softo Gold LED w z\u0142otej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1_KSZT_PROST_Z_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Softo_Gold_LED_w_zlotej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Softo Copper LED w miedzianej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1_KSZT_PROST_Mp_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Softo_Copper_LED_w_miedzianej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Softo Silver LED w srebrnej ramie MDF z pod\u015bwietleniem na \u015bcian\u0119 i na twarz","description":"","image":"uploads\/1_KSZT_PROST_S_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Softo_Silver_LED_w_srebrnej_ramie_MDF_z_podswietleniem_na_sciane_i_na_twarz"},{"value":"Lustro Terra Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/BR_1__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Brown_bez_podswietlenia_LED"},{"value":"Lustro Terra Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/C_1A.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Black_bez_podswietlenia_LED"},{"value":"Lustro Terra Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/Z_1.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Gold_bez_podswietlenia_LED"},{"value":"Lustro Terra Retro bez pod\u015bwietlenia LED","description":"","image":"uploads\/ST_1.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Retro_bez_podswietlenia_LED"},{"value":"Lustro Terra Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/G_1.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Terra Brown z pod\u015bwietleniem LED","description":"","image":"uploads\/BR_1_sciana__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Brown_z_podswietleniem_LED"},{"value":"Lustro Terra Black z pod\u015bwietleniem LED","description":"","image":"uploads\/C_1A_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Black_z_podswietleniem_LED"},{"value":"Lustro Terra Graphite z pod\u015bwietleniem LED","description":"","image":"uploads\/G_1_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Graphite_z_podswietleniem_LED"},{"value":"Lustro Terra Gold z pod\u015bwietleniem LED","description":"","image":"uploads\/Z_1_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Gold_z_podswietleniem_LED"},{"value":"Lustro Terra Retro z pod\u015bwietleniem LED","description":"","image":"uploads\/ST_1_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Terra_Retro_z_podswietleniem_LED"},{"value":"Lustro Nube Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/BR_4__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Brown_bez_podswietlenia_LED"},{"value":"Lustro Nube Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/C_4B.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Black_bez_podswietlenia_LED"},{"value":"Lustro Nube Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/Z_4.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Gold_bez_podswietlenia_LED"},{"value":"Lustro Nube Retro bez pod\u015bwietlenia LED","description":"","image":"uploads\/ST_4.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Retro_bez_podswietlenia_LED"},{"value":"Lustro Nube Black z pod\u015bwietleniem LED","description":"","image":"uploads\/C_4B_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Black_z_podswietleniem_LED"},{"value":"Lustro Nube Brown z pod\u015bwietleniem LED","description":"","image":"uploads\/BR_4A_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Brown_z_podswietleniem_LED"},{"value":"Lustro Nube Gold z pod\u015bwietleniem LED","description":"","image":"uploads\/Z_4_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Gold_z_podswietleniem_LED"},{"value":"Lustro Nube Retro z pod\u015bwietleniem LED","description":"","image":"uploads\/ST_4_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nube_Retro_z_podswietleniem_LED"},{"value":"Lustro Smuga no.1 Gold z pod\u015bwietleniem LED","description":"","image":"uploads\/Z_6B_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_1_Gold_z_podswietleniem_LED"},{"value":"Lustro Smuga no.1 Black z pod\u015bwietleniem LED","description":"","image":"uploads\/C_6A_sciana__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_1_Black_z_podswietleniem_LED"},{"value":"Lustro Smuga no.1 Brown z pod\u015bwietleniem LED","description":"","image":"uploads\/BR_6_sciana__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_1_Brown_z_podswietleniem_LED"},{"value":"Lustro Smuga no.1 Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/C_6A_kopia__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_1_Black_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.1 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/Z_6B.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_1_Gold_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.1 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/BR_6__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_1_Brown_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.2 Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/C_3__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_2_Black_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.2 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/Z_3A.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_2_Gold_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.2 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/BR_3A.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_2_Brown_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.2 Black z pod\u015bwietleniem LED","description":"","image":"uploads\/C_3A_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_2_Black_z_podswietleniem_LED"},{"value":"Lustro Smuga no.2 Gold z pod\u015bwietleniem LED","description":"","image":"uploads\/Z_3A_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_2_Gold_z_podswietleniem_LED"},{"value":"Lustro Smuga no.2 Brown z pod\u015bwietleniem LED","description":"","image":"uploads\/BR_3A_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_2_Brown_z_podswietleniem_LED"},{"value":"Lustro Smuga no.3 Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/BR_7__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_3_Brown_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.3 Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/C_7A__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_3_Black_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.3 Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/Z_7.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_3_Gold_bez_podswietlenia_LED"},{"value":"Lustro Smuga no.3 Brown z pod\u015bwietleniem LED","description":"","image":"uploads\/LEDiGl_13_sciana..jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_3_Brown_z_podswietleniem_LED"},{"value":"Lustro Smuga no.3 Black z pod\u015bwietleniem LED","description":"","image":"uploads\/C_7_sciana__2_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_3_Black_z_podswietleniem_LED"},{"value":"Lustro Smuga no.3 Gold z pod\u015bwietleniem LED","description":"","image":"uploads\/Z_7B_aciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Smuga_no_3_Gold_z_podswietleniem_LED"},{"value":"Lustro Flora Brown bez pod\u015bwietlenia LED","description":"","image":"uploads\/BR_2p.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Brown_bez_podswietlenia_LED"},{"value":"Lustro Flora Black bez pod\u015bwietlenia LED","description":"","image":"uploads\/C_2p.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Black_bez_podswietlenia_LED"},{"value":"Lustro Flora Graphite bez pod\u015bwietlenia LED","description":"","image":"uploads\/G_2p.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Graphite_bez_podswietlenia_LED"},{"value":"Lustro Flora Retro bez pod\u015bwietlenia LED","description":"","image":"uploads\/ST_2p.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Retro_bez_podswietlenia_LED"},{"value":"Lustro Flora Gold bez pod\u015bwietlenia LED","description":"","image":"uploads\/Z_2p.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Gold_bez_podswietlenia_LED"},{"value":"Lustro Flora Brown z pod\u015bwietleniem LED","description":"","image":"uploads\/BR_2p_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Brown_z_podswietleniem_LED"},{"value":"Lustro Flora Black z pod\u015bwietleniem LED","description":"","image":"uploads\/C_2p_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Black_z_podswietleniem_LED"},{"value":"Lustro Flora Graphite z pod\u015bwietleniem LED","description":"","image":"uploads\/G_2p_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Graphite_z_podswietleniem_LED"},{"value":"Lustro Flora Retro z pod\u015bwietleniem LED","description":"","image":"uploads\/ST_2p_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Retro_z_podswietleniem_LED"},{"value":"Lustro Flora Gold z pod\u015bwietleniem LED","description":"","image":"uploads\/Z_2p_sciana.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Flora_Gold_z_podswietleniem_LED"},{"value":"Lustro Harmony no. 2 w czarnej ramie MDF","description":"","image":"uploads\/Harmony.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Harmony_no__2_w_czarnej_ramie_MDF"},{"value":"Lustro Harmony no. 2 w z\u0142otej ramie MDF","description":"","image":"uploads\/harmony_z.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Harmony_no__2_w_zlotej_ramie_MDF"},{"value":"Lustro Harmony no. 2 w bia\u0142ej ramie MDF","description":"","image":"uploads\/harmony_b.png","url":"produkty\/lustra-dekoracyjne\/Lustro_Harmony_no__2_w_bialej_ramie_MDF"},{"value":"Lustro Nava w bia\u0142ej ramie MDF","description":"","image":"uploads\/nava_b.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nava_w_bialej_ramie_MDF"},{"value":"Lustro Nava w czarnej ramie MDF","description":"","image":"uploads\/nava_cz.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nava_w_czarnej_ramie_MDF"},{"value":"Lustro Nava w z\u0142otej ramie MDF","description":"","image":"uploads\/nava_zl.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nava_w_zlotej_ramie_MDF"},{"value":"Lustro Nava w burgundowej ramie MDF","description":"","image":"uploads\/nava_burgund.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Nava_w_burgundowej_ramie_MDF"},{"value":"Lustro Aura w bia\u0142ej ramie MDF","description":"","image":"uploads\/Aura_b.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aura_w_bialej_ramie_MDF"},{"value":"Lustro Aura w czarnej ramie MDF","description":"","image":"uploads\/aura_cz(1).jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aura_w_czarnej_ramie_MDF"},{"value":"Lustro Aura w z\u0142otej ramie MDF","description":"","image":"uploads\/AURA_ZL.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aura_w_zlotej_ramie_MDF"},{"value":"Lustro Aura w kremowej ramie MDF","description":"","image":"uploads\/AURA_KREM.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aura_w_kremowej_ramie_MDF"},{"value":"Lustro Aura w burgundowej ramie MDF","description":"","image":"uploads\/AURA_BUR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Aura_w_burgundowej_ramie_MDF"},{"value":"Lustro Linea w bia\u0142ej ramie MDF","description":"","image":"uploads\/LINEA_B.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Linea_w_bialej_ramie_MDF"},{"value":"Lustro Linea w czarnej ramie MDF","description":"","image":"uploads\/LINEA_CZ.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Linea_w_czarnej_ramie_MDF"},{"value":"Lustro Linea w z\u0142otej ramie MDF","description":"","image":"uploads\/LINEA_ZL.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Linea_w_zlotej_ramie_MDF"},{"value":"Lustro Linea w kremowej ramie MDF","description":"","image":"uploads\/LINEA_KREM.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Linea_w_kremowej_ramie_MDF"},{"value":"Lustro Linea w burgundowej ramie MDF","description":"","image":"uploads\/LINEA_BUR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Linea_w_burgundowej_ramie_MDF"},{"value":"Lustro Lumi w bia\u0142ej ramie MDF","description":"","image":"uploads\/LUMI_B.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Lumi_w_bialej_ramie_MDF"},{"value":"Lustro Lumi w czarnej ramie MDF","description":"","image":"uploads\/LUMI_CZ.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Lumi_w_czarnej_ramie_MDF"},{"value":"Lustro Lumi w z\u0142otej ramie MDF","description":"","image":"uploads\/LUMI_ZL.png","url":"produkty\/lustra-dekoracyjne\/Lustro_Lumi_w_zlotej_ramie_MDF"},{"value":"Lustro Lumi w kremowej ramie MDF","description":"","image":"uploads\/LUMI_KREM.png","url":"produkty\/lustra-dekoracyjne\/Lustro_Lumi_w_kremowej_ramie_MDF"},{"value":"Lustro Lumi w burgundowej ramie MDF","description":"","image":"uploads\/LUMI_BUR.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Lumi_w_burgundowej_ramie_MDF"},{"value":"Lustro Rosa owal w ramie dusty rose","description":"","image":"uploads\/Rosa_owal.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Rosa_owal_w_ramie_dusty_rose"},{"value":"Lustro Lunalight owal w bia\u0142ej ramie MDF z lampk\u0105","description":"","image":"uploads\/owal_bialy.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Lunalight_owal_w_bialej_ramie_MDF_z_lampka"},{"value":"Lustro Claralight w bia\u0142ej ramie MDF z lampk\u0105","description":"","image":"uploads\/g_bialy.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Claralight_w_bialej_ramie_MDF_z_lampka"},{"value":"Lustro Melua w czarnej ramie MDF","description":"","image":"uploads\/add.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Melua_w_czarnej_ramie_MDF"},{"value":"Lustro Lorena w bia\u0142ej ramie MDF","description":"","image":"uploads\/pkojip.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Lorena_w_bialej_ramie_MDF"},{"value":"Lustro Enea w bia\u0142ej ramie MDF","description":"","image":"uploads\/kp_.jpg","url":"produkty\/lustra-dekoracyjne\/Lustro_Enea_w_bialej_ramie_MDF"},{"value":"Pixar Circle","description":"","image":"uploads\/LP_3_TASMA_2.jpg","url":"produkty\/lustra-z-efektem-glebi\/Pixar_Circle"},{"value":"Pixar Rectangle","description":"","image":"uploads\/Infinity_2__1_.jpg","url":"produkty\/lustra-z-efektem-glebi\/Pixar_Rectangle"},{"value":"Pixar Ellipse","description":"","image":"uploads\/2__2_.jpg","url":"produkty\/lustra-z-efektem-glebi\/Pixar_Ellipse"},{"value":"Lustro Fondi bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(82).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Fondi_bez_podswietlenia_LED"},{"value":"Lustro Icon organic 1 bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(89).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Icon_organic_1_bez_podswietlenia_LED"},{"value":"Lustro Icon organic 2 bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(83).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Icon_organic_2_bez_podswietlenia_LED"},{"value":"Lustro Icon organic 3 bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(84).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Icon_organic_3_bez_podswietlenia_LED"},{"value":"Lustro Icon organic 4 bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(85).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Icon_organic_4_bez_podswietlenia_LED"},{"value":"Lustro Icon organic 5 bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(86).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Icon_organic_5_bez_podswietlenia_LED"},{"value":"Lustro Kreon bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(87).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Kreon_bez_podswietlenia_LED"},{"value":"Lustro Atero horizontal bez pod\u015bwietlenia LED","description":"","image":"uploads\/1(88).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Atero_horizontal_bez_podswietlenia_LED"},{"value":"Lustro Corin bez pod\u015bwietlenia LED","description":"","image":"uploads\/S1_2.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Corin_bez_podswietlenia_LED"},{"value":"Lustro Double Corin bez pod\u015bwietlenia LED","description":"","image":"uploads\/S4.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Double_Corin_bez_podswietlenia_LED"},{"value":"Lustro Egg bez pod\u015bwietlenia LED","description":"","image":"uploads\/S1.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Egg_bez_podswietlenia_LED"},{"value":"Lustro Arche bez pod\u015bwietlenia LED","description":"","image":"uploads\/S1(1).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Arche_bez_podswietlenia_LED"},{"value":"Lustro Gamma bez pod\u015bwietlenia LED","description":"","image":"uploads\/S4(1).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Gamma_bez_podswietlenia_LED"},{"value":"Lustro Flos bez pod\u015bwietlenia LED","description":"","image":"uploads\/S2.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Flos_bez_podswietlenia_LED"},{"value":"Lustro Adria bez pod\u015bwietlenia LED","description":"","image":"uploads\/S3.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Adria_bez_podswietlenia_LED"},{"value":"Lustro Pax bez pod\u015bwietlenia LED","description":"","image":"uploads\/S3(1).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Pax_bez_podswietlenia_LED"},{"value":"Lustro Atero vertical bez pod\u015bwietlenia LED","description":"","image":"uploads\/S6.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Atero_vertical_bez_podswietlenia_LED"},{"value":"Lustro Harmony no. 1 bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_1Da2.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Harmony_no__1_bez_podswietlenia_LED"},{"value":"Lustro Harmony no. 2 bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_1Db2.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Harmony_no__2_bez_podswietlenia_LED"},{"value":"Lustro Lawa bez pod\u015bwietlenia LED","description":"","image":"uploads\/MODEL_2B.jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Lawa_bez_podswietlenia_LED"},{"value":"Lustro Atero bez pod\u015bwietlenia LED z szafk\u0105 \u0142azienkow\u0105 na wymiar","description":"","image":"uploads\/a(55).jpg","url":"produkty\/lustra-gladkie-bez-podswietlenia-led\/Lustro_Atero_bez_podswietlenia_LED_z_szafka_lazienkowa_na_wymiar"},{"value":"Szafka GMS-2 front wkl\u0119s\u0142y \/ korpus zaci\u0119ty na 45\u00b0","description":"","image":"uploads\/K_04_kopia(2).jpg","url":"produkty\/szafki\/Szafka_GMS_2_front_wklesly_korpus_zaciety_na_45"},{"value":"Szafka GMS-3 front zlicowany z korpusem \/ korpus prosty 90\u00b0","description":"","image":"uploads\/P_04_kopia.jpg","url":"produkty\/szafki\/Szafka_GMS_3_front_zlicowany_z_korpusem_korpus_prosty_90"},{"value":"Szafka GMS-5 front wkl\u0119s\u0142y \/ korpus zaci\u0119ty na 45\u00b0","description":"","image":"uploads\/KK_04_kopia.jpg","url":"produkty\/szafki\/Szafka_GMS_5_front_wklesly_korpus_zaciety_na_45"},{"value":"Szafka GMS-6 front zlicowany z korpusem \/ korpus prosty 90\u00b0","description":"","image":"uploads\/PP_04_kopia.jpg","url":"produkty\/szafki\/Szafka_GMS_6_front_zlicowany_z_korpusem_korpus_prosty_90"},{"value":"Szafka GMS-8 front wkl\u0119s\u0142y \/ korpus zaci\u0119ty na 45\u00b0","description":"","image":"uploads\/K04_kopia(2).jpg","url":"produkty\/szafki\/Szafka_GMS_8_front_wklesly_korpus_zaciety_na_45"},{"value":"Szafka GMS-9 front zlicowany z korpusem \/ korpus prosty 90\u00b0","description":"","image":"uploads\/P04_kopia.jpg","url":"produkty\/szafki\/Szafka_GMS_9_front_zlicowany_z_korpusem_korpus_prosty_90"},{"value":"Szafka GKS-1","description":"","image":"uploads\/IMG_20241019_WA0010.jpg","url":"produkty\/szafki\/Szafka_GKS_1"},{"value":"Szafka GKS-2","description":"","image":"uploads\/IMG_20241019_WA0011.jpg","url":"produkty\/szafki\/Szafka_GKS_2"},{"value":"Szafka Aura bia\u0142a","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.46.02.jpg","url":"produkty\/szafki\/Szafka_Aura_biala"},{"value":"Szafka Aura czarna","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.51.49.jpg","url":"produkty\/szafki\/Szafka_Aura_czarna"},{"value":"Szafka Aura kremowa","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.52.41.jpg","url":"produkty\/szafki\/Szafka_Aura_kremowa"},{"value":"Szafka Aura burgundowa","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.51.08.jpg","url":"produkty\/szafki\/Szafka_Aura_burgundowa"},{"value":"Szafka Linea bia\u0142a","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.35.35.jpg","url":"produkty\/szafki\/Szafka_Linea_biala"},{"value":"Szafka Linea czarna","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.36.43.jpg","url":"produkty\/szafki\/Szafka_Linea_czarna"},{"value":"Szafka Linea kremowa","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.43.50.jpg","url":"produkty\/szafki\/Szafka_Linea_kremowa"},{"value":"Szafka Linea burgundowa","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.44.26.jpg","url":"produkty\/szafki\/Szafka_Linea_burgundowa"},{"value":"Szafka Lumi bia\u0142a","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.29.53(1).jpg","url":"produkty\/szafki\/Szafka_Lumi_biala"},{"value":"Szafka Lumi czarna","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.28.50.jpg","url":"produkty\/szafki\/Szafka_Lumi_czarna"},{"value":"Szafka Lumi kremowa","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.29.26.jpg","url":"produkty\/szafki\/Szafka_Lumi_kremowa"},{"value":"Szafka Lumi burgundowa","description":"","image":"uploads\/weavy_Gemini_2.5_Flash__Nano_Banana__2025_10_09_at_09.25.00.jpg","url":"produkty\/szafki\/Szafka_Lumi_burgundowa"}];
+</script>
+
+<main>
+<nav class="breadcrumb">
+    <div class="breadcrumb__container container">
+        <ul class="breadcrumb__list unstyle">
+            <li class="breadcrumb__item">
+                <a class="breadcrumb__link" href="/">
+                    Strona głowna
+                </a>
+            </li>
+            <li class="breadcrumb__item">
+                <span class="breadcrumb__spacer">></span>
+                <a class="breadcrumb__link" href="https://guarda.pl/produkty/lustra-dekoracyjne/Lustro_Fala_Light_Green_bez_podswietlenia_LED">
+                    Lustro Fala Light Green bez podświetlenia LED                </a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<section class="product" id="kartaProduktu">
+    <div class="product__container container">
+        <div class="product__wrapper">
+       		<div id="quantity"></div>
+		</div>
+
+		<div class="product__wrapper">
+            <div class="product__side product__side--left">
+            	<div class="product__side--left--image">
+            			                	<a href="uploads/FALA_Zielona.jpg" data-lightbox="product__image"><img id="product-image" class="product__image" src="uploads/FALA_Zielona.jpg" alt="" width="1344" height="1226"></a>
+									</div>
+				<div class="gallery"><div class="gallery-thumbnail"><a href="uploads/galerie/990/___FALA_Zielona.jpg" data-lightbox="product__image"><img src="uploads/galerie/990/___FALA_Zielona.jpg" alt=""></a></div><div class="gallery-thumbnail"><a href="uploads/galerie/990/___ral_6019_1_800x800.png" data-lightbox="product__image"><img src="uploads/galerie/990/___ral_6019_1_800x800.png" alt=""></a></div></div>            </div>
+            <div class="product__side product__side--right mobile-container">
+                <div class="product__basic-infos">
+                    <div class="product__title-and-sdesc">
+                        <h1 id="product-name" class="product__name">
+                        	Lustro Fala Light Green bez podświetlenia LED                        </h1>
+						                    </div>
+                                    </div>
+
+				<div class="product__form-item product__variants">
+					
+							<div style="max-width: 125px; float: left;">
+								<a href="login/zaloguj" class="button">Modele 3D</a>
+							</div>
+						<div style="clear: both;"></div>
+							<section class="attributes" style="margin: 25px 0 0; padding: 20px; border: 1px solid #000000;">
+							    <div class="attributes__container container mobile-container">
+									Dla luster o niestandardowym wymiarze prosimy o złożenie zapytania klikając w poniższy link.<br />
+<br />
+<a href="/kontakt" class="button_red">Link do wycen</a>
+							    </div>
+							</section>	                <form id="parameters" class="product__form">
+						
+												<div class="product__variant gotoweFormaty" rel="1" style="margin-top: 1rem;">
+												    <div class="label" style="padding-bottom: 15px;">
+												        <span style="font-weight: bold;">Proponowane wymiary:</span>
+												    </div>
+												    <div class="product__variant-select-wrapper">
+														<div class="row">
+															<div class="col-xs-12 col-sm-12 col-md-6 col-lg-4" style="padding-bottom: 1.5rem;"><div class="button black" rel="50|140">50x140cm</div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4" style="padding-bottom: 1.5rem;"><div class="button black" rel="60|140">60x140cm</div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4" style="padding-bottom: 1.5rem;"><div class="button black" rel="60|150">60x150cm</div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4" style="padding-bottom: 1.5rem;"><div class="button black" rel="60|180">60x180cm</div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4" style="padding-bottom: 1.5rem;"><div class="button black active" rel="70|160" selected="selected">70x160cm</div></div><div class="col-xs-12 col-sm-12 col-md-6 col-lg-4" style="padding-bottom: 1.5rem;"><div class="button black" rel="80|170">80x170cm</div></div>
+														</div>
+												    </div>
+												</div>
+								<div class="product_pole_kalkulator" style="margin: 25px 0 0;">
+									<b>Podaj niestandardowy wymiar</b>
+								</div>
+								<div class="product_pole_kalkulator" style="margin: 5px 0 15px;">
+									<small style="color: #666666;">Nie znalazłeś rozmiaru w proponowanych poniżej? Wpisz swoje parametry i poznaj cenę.</small>
+								</div>
+								<div class="product_pole product_pole_kalkulator">
+								    <div class="label">
+								        <span>Szerokość (cm)</span>
+								    </div>
+								    <div class="field">
+										<div class="form-group" style="margin: 0;">
+											<input type="text" name="width" value="70" style="color: #FFFFFF">
+
+										</div>
+								    </div>
+								</div>
+								<div class="product_pole product_pole_kalkulator">
+								    <div class="label">
+								        <span>Wysokość (cm)</span>
+								    </div>
+								    <div class="field">
+										<div class="form-group" style="margin: 0;">
+											<input type="text" name="height" value="160" style="color: #FFFFFF">
+
+										</div>
+								    </div>
+								</div>
+									<div class="product_pole product_pole_kalkulator">
+									    <div class="label">
+									        
+									    </div>
+										<div class="field">
+											<div>
+												<label class="orientation horizontal"><input type="radio" name="orientation" value="H">
+ Poziom</label>
+												<label class="orientation vertical"><input type="radio" name="orientation" value="V">
+ Pion</label>
+											</div>
+
+											<div class="orientationInfo">Uwaga! Zamawiasz produkt <span></span></div>
+										</div>
+									</div>
+								<div class="productIndividualInfo" style="display: none;">
+									<div class="productIndividualInfoDefault">
+									</div>
+									<div class="productIndividualInfoNieprawidlowyFormat">
+										<img src="template/sklepzlustrami/assets/img/icon_warning_triangle.svg" alt="" style="width: 25px !important;">
+										Złóż indywidualne zapytanie o wycenę dla tego rozmiaru<br/><br/><a href="/kontakt" class="button_red">Link</a>
+									</div>
+								</div>					</form>
+					
+								<div>
+									<div style="margin: 25px 0 15px;"><b>Wybierz dodatki</b></div>
+									<form id="additions" action="#">
+										<div class="additions2267"></div>
+										<div class="additions1400"></div>
+									</form>
+								</div>                </div>
+				<div class="product__form-item product__prices">
+                	                    <div class="product__prices-item product__price flex_50">
+                        Cena konfiguracji <b id="priceBrutto" class="product__price-amount"></b>
+                    </div>
+					
+					
+					<div class="product__prices-item flex_25">
+                        Czas realizacji <b>10 dni</b>
+                    </div>
+					<div class="product__prices-item flex_25">
+                        Koszt dostawy <b>0 zł</b>
+                    </div>
+					
+					
+					
+                    <div class="flex-filler">
+                    </div>
+                </div>
+				<div class="product__form-item addToCart">
+					<div id="add-to-cart" class="button product__add-to-cart">
+                    	Dodaj do koszyka
+						<i class="chevron-right"></i>
+                	</div>
+				</div>
+                <div class="loader__wrapper">
+                    <i class="loader"></i>
+                </div>
+				            </div>
+        </div>
+    </div>
+</section>
+
+<section class="product-description">
+    <div class="product-description__container container">
+        <h2 class="section-title"><b>OPIS</b></h2>
+        <div class="product-description__wrapper" data-aos="fade-up">
+        	<p>
+	<span style="font-size: 20px;"><strong>Nietuzinkowy kształt, subtelna elegancja i efektowny design &ndash; Fala to model, kt&oacute;ry dodaje przestrzeni charakteru i nowoczesnego wyrazu. Idealnie sprawdzi się w salonie, sypialni czy przedpokoju, tworząc stylowy akcent.</strong></span></p>
+<p>
+	<span style="font-size: 20px;">Dzięki możliwości personalizacji rozmiaru, można dopasować go idealnie do swoich potrzeb - napisz do nas , a zrobimy dla Ciebie indywidualną wycenę.&nbsp;</span></p>
+<p>
+	<span style="font-size: 20px;"><span style="color: rgb(67, 67, 67); font-family: Roboto, sans-serif;">Rama dostępna w opcji regularnej lub slim wykonana została z płyty MDF zabezpieczonej przed działaniem wilgoci oraz pokryta jest wysokiej jakości lakierem poliuretanowym, co pozwala na uzyskanie jednolitej, gładkiej powierzchni.Dzięki temu rama jest bardzo elegancka, a dodatkowo cechuje się dużą wytrzymałością i odpornością na wilgoć. Rama posiada p&oacute;łmatowe wykończenie, co nadaje jej uniwersalnego charakteru i dzięki temu będzie bardzo dobrze wsp&oacute;łgrać zar&oacute;wno z matowymi, jak i połyskującymi elementami w łazience.</span></span></p>
+<ul style="box-sizing: border-box; color: rgb(0, 0, 0); font-family: Montserrat, sans-serif; font-size: medium;">
+	<li style="box-sizing: border-box;">
+		<span style="font-size: 20px;"><span style="box-sizing: border-box;"><span style="box-sizing: border-box; font-weight: bolder;">Rama:</span>&nbsp;wykonana z MDF-u, wytrzymała i solidna</span></span></li>
+	<li style="box-sizing: border-box;">
+		<span style="font-size: 20px;"><span style="box-sizing: border-box;"><span style="box-sizing: border-box; font-weight: bolder;">Kształt:</span>&nbsp;nieregularny, geometryczny, falisty, nowoczesny</span></span></li>
+	<li style="box-sizing: border-box;">
+		<span style="font-size: 20px;"><span style="box-sizing: border-box;"><span style="box-sizing: border-box; font-weight: bolder;">Styl:&nbsp;</span>minimalistyczny, wpisujący się w najnowsze trendy wnętrzarskie</span></span></li>
+	<li style="box-sizing: border-box;">
+		<span style="font-size: 20px;"><span style="box-sizing: border-box;"><strong>Kolor ramy:</strong> RAL 6019</span></span></li>
+</ul>
+<p style="box-sizing: border-box; font-family: Roboto, sans-serif; color: rgb(67, 67, 67); line-height: 1.6; font-size: medium;">
+	<span style="font-size: 20px;"><span style="box-sizing: border-box;">Każde nasze lustro wykonane jest z najwyższej jakości szkła belgijskiej firmy AGC z podlewem odpornym na korozję i wilgoć.</span></span></p>
+<p style="box-sizing: border-box; font-family: Roboto, sans-serif; color: rgb(67, 67, 67); line-height: 1.6; font-size: medium;">
+	<span style="font-size: 20px;"><span style="box-sizing: border-box;">Każde lustro posiada zestaw montażowy w pakiecie i&nbsp; jest od razu gotowe do montażu.</span></span></p>
+<p>
+	&nbsp;</p>
+			
+			
+		            <div class="product-description__item product-description__slider splide">
+		                <div class="splide__track">
+		                    <div class="splide__list">
+                        <div class="product-description__slide splide__slide">
+                            <a href="uploads/galerie/990/___FALA_Zielona.jpg" data-lightbox="product-description__slide-image"><img class="product-description__slide-image" src="uploads/galerie/990/___FALA_Zielona.jpg" alt="Default alt" width="2778" height="1474"></a>
+                        </div>
+                        <div class="product-description__slide splide__slide">
+                            <a href="uploads/galerie/990/___ral_6019_1_800x800.png" data-lightbox="product-description__slide-image"><img class="product-description__slide-image" src="uploads/galerie/990/___ral_6019_1_800x800.png" alt="Default alt" width="2778" height="1474"></a>
+                        </div>
+		                    </div>
+		                </div>
+		            </div>        </div>
+    </div>
+</section>
+
+
+		<section class="attributes">
+		    <div class="attributes__container container mobile-container">
+		        <h2 class="section-title" style="margin-bottom: 0;"><b>DANE</b> TECHNICZNE PRODUKTU STANDARDOWEGO</h2>
+				<h3 class="section-title" style="margin-top: 0;">(w przypadku wybrania dodatkowych akcesoriów do zamawianego produktu poniższe parametry mogą ulec zmianie)</h3>
+		        <table class="attributes-table" data-aos="fade-up">
+		            <thead class="attributes-table__thead">
+		                <tr>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Rodzaj ramy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Szerokość ramy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Grubość ramy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Kolor ramy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Wykończenie ramy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Kolor ramy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Grubość lustra
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Zestaw montażowy
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Gwarancja producenta
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Rodzaj podświetlenia
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Kształt
+		                    </th>
+		                    <th class="attributes__attribute-item attributes__attribute-name">
+		                        Wykończenie krawędzi
+		                    </th>
+		                </tr>
+		            </thead>
+		            <tbody class="attributes-table__tbody">
+		                <tr>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Rodzaj ramy">
+		                        Lakierowany MDF
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Szerokość ramy">
+		                        45 mm
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Grubość ramy">
+		                        22 mm
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Kolor ramy">
+		                        Pastelowa zieleń RAL  6019
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Wykończenie ramy">
+		                        Półmat
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Kolor ramy">
+		                        Zielony
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Grubość lustra">
+		                        4 mm
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Zestaw montażowy">
+		                        TAK
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Gwarancja producenta">
+		                        2 lata
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Rodzaj podświetlenia">
+		                        Brak
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Kształt">
+		                        Falowany
+		                    </th>
+		                    <td class="attributes__attribute-item attributes__attribute-value" data-label="Wykończenie krawędzi">
+		                        Poler
+		                    </th>
+		                </tr>
+		            </tbody>
+		        </table>
+		    </div>
+		</section>
+		<section class="downloads">
+		    <div class="downloads__container container mobile-container">
+		        <h2 class="section-title"><b>DO</b> POBRANIA</h2>
+		        <div class="downloads__wrapper" data-aos="fade-up">
+		            <div class="downloads__item">
+						<a class="downloads__link" href="uploads/INSTRUKCJA_INTERNET(1).pdf">
+		                    <div class="downloads__image-wrapper">
+		                        <img class="downloads__image" src="template/sklepzlustrami/assets/img/product/6.png" alt="Default alt" width="58" height="58">
+		                    </div><b class="downloads__title">Instrukcja montażu lustra</b></a>
+		            </div>
+		        </div>
+		    </div>
+		</section>
+		<section class="featured-products cards alternative without-spacer">
+		    <div class="cards__container container mobile-container">
+		        <h2 class="section-title"><b>PRODUKTY</b> POLECANE</h2>
+		        <div class="cards__wrapper" data-aos="fade-up">
+    <article class="card">
+        <div class="card__wrapper">
+            <a class="image-link" href="produkty/lustra-dekoracyjne/Lustro_Aura_w_zlotej_ramie_MDF">
+				<img class="card__image" src="uploads/AURA_ZL.jpg" alt="Lustro Aura w złotej ramie MDF" width="916" height="834">
+			</a>
+            <div class="card__desc">
+                <a href="produkty/lustra-dekoracyjne/Lustro_Aura_w_zlotej_ramie_MDF">
+					<h3 class="card__title"><b>Lustro</b>  Aura w złotej ramie MDF</h3>
+				</a>
+                <p class="card__content">
+					
+	Lustro Aura to esencja subtelnej elegancji i harmonii form. Model ten należy do kolekcji stworzonej we wsp&oacute;łpracy z&nbsp;Agnieszką Nabakowską&nbsp;&ndash; projektantką, kt&oacute;ra połączyła nowoczesną...
+                </p>
+                <a class="card__link button" href="produkty/lustra-dekoracyjne/Lustro_Aura_w_zlotej_ramie_MDF" title="Czytaj więcej">
+					<i class="chevron-right"></i>
+				</a>
+            </div>
+        </div>
+    </article>
+    <article class="card">
+        <div class="card__wrapper">
+            <a class="image-link" href="produkty/lustra-dekoracyjne/Lustro_Mona_w_miedzianej_ramie_MDF_z_podswietleniem_LED">
+				<img class="card__image" src="uploads/1(30).jpg" alt="Lustro Mona w miedzianej ramie MDF z podświetleniem LED" width="916" height="834">
+			</a>
+            <div class="card__desc">
+                <a href="produkty/lustra-dekoracyjne/Lustro_Mona_w_miedzianej_ramie_MDF_z_podswietleniem_LED">
+					<h3 class="card__title"><b>Lustro</b>  Mona w miedzianej ramie MDF z podświetleniem LED</h3>
+				</a>
+                <p class="card__content">
+					
+	
+
+	Mona to seria luster o organicznym kształcie, kt&oacute;re swoją oryginalnością i nowoczesnością przyciągają wzrok&nbsp;oraz&nbsp;nadają pomieszczeniom niepowtarzalny charakter.&nbsp;Rama w...
+                </p>
+                <a class="card__link button" href="produkty/lustra-dekoracyjne/Lustro_Mona_w_miedzianej_ramie_MDF_z_podswietleniem_LED" title="Czytaj więcej">
+					<i class="chevron-right"></i>
+				</a>
+            </div>
+        </div>
+    </article>
+    <article class="card">
+        <div class="card__wrapper">
+            <a class="image-link" href="produkty/lustra-podswietlane-led/Lustro_Gamma_LED_z_podswietleniem_na_sciane">
+				<img class="card__image" src="uploads/1_owal_na_sciane_neutralne(1).jpg" alt="Lustro Gamma LED z podświetleniem na ścianę" width="916" height="834">
+			</a>
+            <div class="card__desc">
+                <a href="produkty/lustra-podswietlane-led/Lustro_Gamma_LED_z_podswietleniem_na_sciane">
+					<h3 class="card__title"><b>Lustro</b>  Gamma LED z podświetleniem na ścianę</h3>
+				</a>
+                <p class="card__content">
+					
+	Nietuzinkowy kształt lustra Gamma z kolekcji Flash z wyraźne zaokrąglonymi krawędziami to absolutny hit w trendach wnętrzarskich.&nbsp;
+
+	Jest to propozycja dla os&oacute;b ceniących sobie nowoczesność i...
+                </p>
+                <a class="card__link button" href="produkty/lustra-podswietlane-led/Lustro_Gamma_LED_z_podswietleniem_na_sciane" title="Czytaj więcej">
+					<i class="chevron-right"></i>
+				</a>
+            </div>
+        </div>
+    </article>
+		        </div>
+		    </div>
+		</section>				
+	<script type="text/javascript">
+		/**
+ * PIERWSZE załadowanie PARAMETRÓW i CENNIKA
+ */
+
+$(document).ready(function() {
+    loadCennik();
+	loadProductGuarda();
+});
+
+
+
+
+/**
+ * ZMIANA PARAMETRÓW / DODATKÓW / WYMIARÓW
+ */
+
+$('#parameters select, #parameters input, #additions select').live('change', function()
+{
+    if(parseInt($(this).val()) > 0)
+	{
+        loadCennik();
+
+
+		// Pobranie WYMIARÓW
+		var banerX = $("#kartaProduktu div.product_pole_kalkulator input[name=width]").val();
+		var banerY = $("#kartaProduktu div.product_pole_kalkulator input[name=height]").val();
+
+		// Zaznaczenie GOTOWEGO FORMATU
+		$("#kartaProduktu div.gotoweFormaty .button").removeClass('active');
+		$("#kartaProduktu div.gotoweFormaty .button[rel='" + banerX + "|" + banerY + "']").addClass('active');
+    }
+});
+
+
+
+/**
+ * ZMIANA NAKŁADU
+ * - zaznaczenie NAKŁADU (jeśli istnieje)
+ * - załadowanie CENNIKA (jeśli brak)
+ */
+
+$("#kartaProduktu div.kalkulatorQuantity input[name=quantity]").change(function() {
+
+	// RESET
+	$('div.kalkulatorQuantity .netto').html('');
+	$('div.kalkulatorQuantity .brutto').html('');
+
+	$("#kartaProduktu #priceInfo div.buyPrice div.netto > div:last").html('');
+	$("#kartaProduktu #priceInfo div.buyPrice div.brutto > div:last").html('');
+	$("#kartaProduktu #priceInfo div.sellPrice div.netto > div:last").html('');
+	$("#kartaProduktu #priceInfo div.sellPrice div.brutto > div:last").html('');
+	$("#kartaProduktu #priceInfo div.profitPrice div.netto > div:last").html('');
+	$("#kartaProduktu #priceInfo div.profitPrice div.brutto > div:last").html('');
+
+
+	var id = parseInt($(this).val());
+	if($('#quantity tr[data-quantity=' + id + ']').length > 0)
+	{
+		$("#kartaProduktu div.product_table tbody tr[data-quantity=" + id + "] td:first-child").trigger("click");
+	}
+	else
+	{
+		loadCennik(true);
+	}
+
+});
+
+
+
+/**
+ * Załadowanie CENNIKA
+ */
+
+function loadCennik(firstLoad)
+{
+	var url = 'produkty/cennik/lustra-dekoracyjne/Lustro_Fala_Light_Green_bez_podswietlenia_LED/2541/2554';
+
+
+
+	/************************************************
+	/* PIONOWO / POZIOMO
+	/************************************************/
+
+	// Szerokość / wysokość
+	var width  = parseInt($("#parameters input[name=width]").val());
+	var height = parseInt($("#parameters input[name=height]").val());
+
+	if(width > height)
+	{
+		$("#parameters input[name=orientation][value=H]").prop("checked", true);
+		$("#parameters .orientationInfo").show().find("span").html("poziomy");
+	}
+	else if(height > width)
+	{
+		$("#parameters input[name=orientation][value=V]").prop("checked", true);
+		$("#parameters .orientationInfo").show().find("span").html("pionowy");
+	}
+	else
+	{
+		$("#parameters input[name=orientation]").prop("checked", false);
+		$("#parameters .orientationInfo").hide().find("span").html("kwadratowy");
+	}
+
+
+
+    $.ajax({
+        url:		url,
+        type:		"POST",
+        data:		$('#parameters, #additions, div.kalkulatorQuantity input[name=quantity]').serialize(),
+
+		beforeSend: function()
+		{
+			$('<div>', { 'class' : 'blocking' }).appendTo('#parameters');
+			$('#quantity').html('<div class="ajax-loader"><img src="template/sklepzlustrami/assets/img/loader.svg" alt="" /></div>');
+
+			$('#kartaProduktu div.czasDrukuBox div.description').html('<div class="ajax-loader2"><img src="template/sklepzlustrami/assets/img/loader.svg" alt="" /></div>');
+			$('#kartaProduktu div.produkt div.description').html('<div class="ajax-loader2"><img src="template/sklepzlustrami/assets/img/loader.svg" alt="" /></div>');
+			$('#kartaProduktu div.termin_dostawy div.description').html('<div class="ajax-loader2"><img src="template/sklepzlustrami/assets/img/loader.svg" alt="" /></div>');
+			$('#kartaProduktu div.koszt_wysylki div.description').html('<div class="ajax-loader2"><img src="template/sklepzlustrami/assets/img/loader.svg" alt="" /></div>');
+			
+			$("#kartaProduktu div.podgladProduktuBox").html('<div class="ajax-loader2"><img src="template/sklepzlustrami/assets/img/loader.svg" alt="" /></div>');
+
+			$('#kartaProduktu a.print_calculate').addClass('disable');
+			$('#kartaProduktu div.addToCart').addClass('disable');
+		},
+        success: function(data)
+        {
+			$('div.blocking').remove();
+
+            try
+            {
+                var obj = jQuery.parseJSON(data);
+            }
+            catch(err)
+            {
+                $("#parameters").find('select:disabled').attr('disabled', '');
+				$("#additions").find('select:disabled').attr('disabled', '');
+				$("#fotolia-image").find('select:disabled').attr('disabled', '');
+
+				$('#quantity').html('');
+				$('.gotoweFormatyContainer').html('');
+
+				            }
+
+
+            if(obj.table)
+            {
+				// Usunięcie PARAMETRÓW
+				$('#parameters .product_pole[rel]').remove();
+
+				// Załadowanie NOWYCH PARAMETRÓW
+				$('#parameters').append(obj.form);
+
+
+				// Dodatki
+				if(obj.additions)
+				{
+					$.each(obj.additions, function(key, item) {
+					
+						// Usunięcie DODATKÓW
+						$('#additions .additions' + key + ' .product_pole[rel]').remove();
+
+						// Załadowanie NOWYCH DODATKÓW
+						$('#additions .additions' + key).append(item.form);
+					});
+				}
+
+
+				// Załadowanie TABELKI z CENNIKIEM
+				$('#quantity').html(obj.table);
+
+				// Załadowanie MAKIET
+                // OFF    //$("#makiety_desc").html(obj.makiety).find("p:first-child").html('<div class="h2">Makiety do pobrania:<br>' + $("#makiety_desc").find("p:first-child span").html() + '</div>');
+				$("div.produkt div.makiety a").attr('title','');
+
+
+				// Podgląd produktu
+				if(obj.makietyArray && obj.makietyArray.img)
+				{
+					$("#kartaProduktu div.podgladProduktuBox").html('<a href="' + obj.makietyArray.img + '" rel="lightbox" title="Podgląd produktu"><img src="' + obj.makietyArray.img + '" alt="" style="max-width: 100%;"></a>');
+				}
+				else
+				{
+					$("#kartaProduktu div.podgladProduktuBox").html('');
+				}
+
+
+				// SZAFKI
+				if(obj.additions)
+				{
+					var previews = {"10604":{"name":"","file":""},"10333":{"name":"","file":""},"10605":{"name":"","file":""},"10606":{"name":"","file":""},"10607":{"name":"","file":""},"10608":{"name":"","file":""},"10335":{"name":"","file":""},"10336":{"name":"","file":""},"10609":{"name":"","file":""}};
+					$.each(obj.additions, function(key, item) {
+
+						$.each($('#additions .additions' + key + ' option[selected="selected"]'), function(keyW, itemW) {
+							var wariantID = $(itemW).val();
+
+							if (previews.hasOwnProperty(wariantID)) {
+								if (previews[wariantID].hasOwnProperty("file")) {
+									if(previews[wariantID].file) {
+										$("#kartaProduktu .product__side--left--image").html('<a href="uploads/' + previews[wariantID].file + '" data-lightbox="product__image"><img id="product-image" class="product__image" src="uploads/' + previews[wariantID].file + '" alt="" width="1344" height="1226"></a>');
+									}
+								}
+							}
+						})
+					});
+				}
+
+
+				// Karta produktu
+				if(obj.makietyArray && obj.makietyArray.jpg)
+				{
+					$("#makiety_desc").html('<a href="' + obj.makietyArray.jpg + '" class="makieta_jpg" target="_blank">Karta produktu</a>');
+				}
+				else
+				{
+					$("#makiety_desc").html('');
+				}
+
+				// Załadowanie LIGHTBOX
+				// loadLightbox();
+
+
+
+				/**
+				 * Pobranie PIERWSZEGO NAKŁADU w tabelce
+				 */
+				
+				var id			= $("#kartaProduktu div.product_table table tbody tr:first-child").attr("rel");
+				var quantity	= $("#kartaProduktu div.product_table table tbody tr:first-child td:first-child").text();
+				var price		= $("#kartaProduktu div.product_table table tbody tr:first-child td.brutto").text();
+				var priceBase	= $("#kartaProduktu div.product_table table tbody tr:first-child").attr("data-baseprice-brutto");
+
+
+				// GUARDA
+				if(price == priceBase) {
+					$("#kartaProduktu #priceBrutto").html(price);					
+				} else {
+					$("#kartaProduktu #priceBrutto").html('<s>' + priceBase + '</s> ' + price);
+				}
+				
+
+
+
+				// Parametry produktu
+				var informacje = '';
+
+
+				/**
+				 * Jeśli załadowano TABELKĘ z CENNIKIEM
+				 */
+
+				if($('#quantity').find('.product_table').length)
+				{
+					/**
+					 * Sklejenie PARAMETRÓW wybranego PRODUKTU
+					 */
+
+					// Parametry
+					$('#parameters div.product_pole').each(function() {
+
+						// Wymiary z KALKULATORA
+						if($(this).hasClass('product_pole_kalkulator'))
+						{
+							informacje += '<div>' + $(this).find("div.label span").text() + ' ' + $(this).find("input[name=width]").val() + 'x' + $(this).find("input[name=height]").val() + ' cm</div>';
+						}
+
+						// Każdy pozostały PARAMETR
+						else
+						{
+							informacje += '<div>' + $(this).find("div.label span").text() + ' ' + $(this).find("select option:selected").text() + '</div>';
+						}
+
+					});
+					
+					
+					// Dodatki
+					$('#additions div.product_pole').each(function() {
+
+						// Wymiary z KALKULATORA
+						if($(this).hasClass('product_pole_kalkulator'))
+						{
+							informacje += '<div>' + $(this).find("div.label span").text() + ' ' + $(this).find("input[name=width]").val() + 'x' + $(this).find("input[name=height]").val() + ' cm</div>';
+						}
+
+						// Każdy pozostały PARAMETR
+						else
+						{
+							informacje += '<div>' + $(this).find("div.label span").text() + ' ' + $(this).find("select option:selected").text() + '</div>';
+						}
+
+					});
+					
+					
+					// Nakład
+					informacje += '<div class="quantity">Nakład: ' + quantity + '</div>';
+					
+					// Cena brutto
+					informacje += '<div class="h3 price">Cena: ' + price + ' brutto</h3>';
+
+					
+					// Załadowanie opisu WYBRANEGO PRODUKTU
+					$("#kartaProduktu div.informacjeBox div.produkt div.description").html(informacje);
+
+					
+					/****************************************************************************************************************************/
+
+
+					// CZAS DRUKU
+					$('#kartaProduktu div.czasDrukuBox div.description').html(obj.czas_druku);
+
+					// TERMIN DOSTAWY
+					$('#kartaProduktu div.termin_dostawy div.description').html(obj.termin_dostawy);
+
+					// KOSZT WYSYLKI
+					$('#kartaProduktu div.koszt_wysylki div.description').html(obj.koszt_wysylki);
+
+
+					/************************************************************************
+					/* GURARDA - przy akceptacji plików OVERRIDE
+					/************************************************************************/
+
+					$('div.czasDrukuBox div.description > div').html( 'do ' + $('div.czasDrukuBox div.description > div').text() + ' roboczych' );
+
+					
+					/****************************************************************************************************************************/
+
+
+					// DODAJ DO KOSZYKA - zamiana linku
+					$("#kartaProduktu div.addToCart .product__add-to-cart").attr("data-url", id);
+					$('#kartaProduktu div.addToCart').removeClass('disable');
+
+					// DRUKUJ KALKULACJE - zmiana linku
+					$("#kartaProduktu a.print_calculate").attr("href", id.replace("do_koszyka/", "") + "/kalkulacja.pdf");
+					$('#kartaProduktu a.print_calculate').removeClass('disable');
+
+					
+					/****************************************************************************************************************************/
+
+
+					// Zaznaczenie PIERWSZEGO NAKŁADU jako AKTYWNY
+					$("#kartaProduktu div.product_table table tbody tr:first-child").addClass("active");
+
+
+					setTimeout(function() {
+						
+						var customQuantity = parseInt($("#kartaProduktu div.kalkulatorQuantity input[name=quantity]").val());
+						
+						if(customQuantity > 0)
+						{
+							$("#kartaProduktu div.product_table table tbody tr[data-quantity=" + customQuantity + "] td:first-child").trigger("click");
+						}
+						else
+						{
+							$("#kartaProduktu div.product_table table tbody tr:first-child td:first-child").trigger("click");
+						}
+
+						}, 25);
+	
+	
+					// Załadoawnie GOTOWYCH FORMATÓW
+					if(obj.gotowe_formaty)
+					{
+						$('#kartaProduktu .gotoweFormatyContainer').html(obj.gotowe_formaty);
+					}
+					else
+					{
+						$('#kartaProduktu .gotoweFormatyContainer').html('');
+					}
+
+
+					$("#kartaProduktu .product__form-item.product__prices").show();
+					$("#kartaProduktu .product__form-item.addToCart").show();
+					$("#kartaProduktu #quantity").show();
+
+					$("#kartaProduktu .productIndividualInfoDefault").show();
+					$("#kartaProduktu .productIndividualInfoNieprawidlowyFormat").hide();
+				}
+				else
+				{
+					$("#kartaProduktu .product__form-item.product__prices").hide();
+					$("#kartaProduktu .product__form-item.addToCart").hide();
+					$("#kartaProduktu #quantity").hide();
+
+					$("#kartaProduktu .productIndividualInfoDefault").hide();
+					$("#kartaProduktu .productIndividualInfoNieprawidlowyFormat").show();
+				}
+
+
+				// FOTOLIA - odblokowanie
+				$("#fotolia-image").find('select').each(function() {
+					$(this).removeAttr('disabled');
+				});
+				
+				
+				// GUARDA
+				loadProductGuarda();
+
+			}
+            else
+            {
+                $("#parameters").find('select:disabled').attr('disabled','');
+				$("#additions").find('select:disabled').attr('disabled','');
+				$("#fotolia-image").find('select:disabled').attr('disabled', '');
+            }
+
+
+
+			/**
+			 * ZAZNACZENIE wybranego NAKŁAD
+			 */
+
+			$("#kartaProduktu div.product_table tbody td").click(function(event) {
+
+				var $_row 			= $(this).parent();
+				var id				= $_row.attr("rel");
+				var quantity		= $_row.find(".first_col").text();
+				var price			= $_row.find("td.brutto").text();
+
+				var czas_druku		= $_row.attr('data-days');
+				var termin_dostawy	= $_row.attr('data-delivery');
+
+
+				/************************************************************************
+				/* GURARDA - czas druku OVERRIDE
+				/************************************************************************/
+
+				czas_druku = 'do ' + czas_druku + ' roboczych';
+
+
+				// CZAS DRUKU
+				$('div.czasDrukuBox div.description > div').html(czas_druku);
+
+				// TERMIN DOSTAWY
+				$('div.termin_dostawy div.description > div').html(termin_dostawy);
+
+
+				/****************************************************************************************************************************/
+
+
+				// Usunięcie ZAZNACZEŃ NAKŁADÓW
+				$("#kartaProduktu div.product_table tbody tr").each(function() {
+					$(this).removeClass("active");
+				});
+
+				// ZAZNACZENIE nakładu
+				$("#kartaProduktu div.product_table tbody tr[rel='" + id + "']").addClass("active");
+				
+				// DODAJ DO KOSZYKA - zamiana linku
+				$("#kartaProduktu div.addToCart .product__add-to-cart").attr("data-url", id);
+
+				// DRUKUJ KALKULACJE - zmiana linku
+				$("#kartaProduktu a.print_calculate").attr("href", id.replace("do_koszyka/", "") + "/kalkulacja.pdf");
+
+
+				/****************************************************************************************************************************/
+
+
+				// Nakład - zmiana opisu WYBRANEGO PRODUKTU
+				$("#kartaProduktu div.informacjeBox div.produkt div.description .quantity").html('Nakład: ' + quantity);
+
+				// Cena brutto - zmiana opisu WYBRANEGO PRODUKTU
+				$("#kartaProduktu div.informacjeBox div.produkt div.description .price").html('Cena: ' + price + ' brutto');
+
+
+				/****************************************************************************************************************************/
+
+
+				/**
+				 * [BOX pod TABELKĄ] Podaj swój własny nakład
+				 */
+
+				var quantityInt = $_row.attr("data-quantity");
+				if(quantityInt > 0)
+				{
+					var netto  			= $_row.find("td.netto").text();
+					var brutto 			= $_row.find("td.brutto").text();
+					var baseNetto 		= $_row.attr('data-baseprice-netto');
+					var baseBrutto		= $_row.attr('data-baseprice-brutto');
+					var rebateNetto 	= $_row.attr('data-rebate-netto');
+					var rebateBrutto	= $_row.attr('data-rebate-brutto');
+
+
+					// Cena NETTO - zmiana
+					$('#kartaProduktu div.kalkulatorQuantity .netto').html("netto: " + netto);
+
+					// Cena BRUTTO - zmiana
+					$('#kartaProduktu div.kalkulatorQuantity .brutto').html("brutto: " + brutto);
+
+					// ILOŚĆ = zmiana
+					$('#kartaProduktu div.kalkulatorQuantity input[name=quantity]').val(quantityInt);
+
+
+
+					/************************************************************************
+					/* GURARDA - SUGEROWANA CENA SPRZEDAŻY
+					/************************************************************************/
+
+					$("#kartaProduktu #priceInfo div.buyPrice div.netto > div:last").html(netto);
+					$("#kartaProduktu #priceInfo div.buyPrice div.brutto > div:last").html(brutto);
+					$("#kartaProduktu #priceInfo div.sellPrice div.netto > div:last").html(baseNetto);
+					$("#kartaProduktu #priceInfo div.sellPrice div.brutto > div:last").html(baseBrutto);
+					$("#kartaProduktu #priceInfo div.profitPrice div.netto > div:last").html(rebateNetto);
+					$("#kartaProduktu #priceInfo div.profitPrice div.brutto > div:last").html(rebateBrutto);
+				}
+			});
+			
+			
+			
+			/************************************************************************
+			/* GURARDA - select OVERRIDE
+			/************************************************************************/
+			
+						
+								
+					$('#kartaProduktu div.product_pole[rel=521] .label').hide();
+					$('#kartaProduktu div.product_pole[rel=521] .field label').remove();							
+				
+				
+				$('#kartaProduktu select[rel=521]').each(function(i, select) {
+				    var $select = $(select);
+				    $select.find('option').each(function(j, option){
+				        var $option = $(option);
+
+				        // Create a radio:
+				        var $radio = $('<input type="radio" class="overrideSelect" rel="' +  $select.attr('rel') + '" style="margin-right: 5px;" />');
+
+				        // Set name and value:
+				        $radio.attr('name', $select.attr('name')).attr('value', $option.val());
+
+				        // Set checked if the option was selected
+				        if ($option.attr('selected')) $radio.attr('checked', 'checked');
+
+				        // Insert radio before select box:
+						$select.before( $("<label />", {
+						  				append: [$radio, $option.text()] // include our $input and also some text description
+										}).attr('class', 'orientation inline') ).parent().removeClass('select-wrapper');
+						
+				    });
+
+//					// Przeładowanie (po pierwszym załadowaniu "pypków"), czyli przed ukryciem <select>
+//					if($select.css('display') == 'inline-block')
+//					{
+//						//						
+//					}
+					
+					// Ukrycie <select>
+					$select.hide();
+				});
+
+
+				// trigger select change
+				$('#kartaProduktu div.product_pole[rel=521] .overrideSelect').click(function() {
+					$('#kartaProduktu div.product_pole[rel=521] select[name="' + $(this).attr('name') + '"] option[value="' + $(this).attr('value') + '"]').prop('selected', true).change();
+				});
+
+			
+								
+					$('#kartaProduktu div.product_pole[rel=551] .label').hide();
+					$('#kartaProduktu div.product_pole[rel=551] .field label').remove();							
+				
+				
+				$('#kartaProduktu select[rel=551]').each(function(i, select) {
+				    var $select = $(select);
+				    $select.find('option').each(function(j, option){
+				        var $option = $(option);
+
+				        // Create a radio:
+				        var $radio = $('<input type="radio" class="overrideSelect" rel="' +  $select.attr('rel') + '" style="margin-right: 5px;" />');
+
+				        // Set name and value:
+				        $radio.attr('name', $select.attr('name')).attr('value', $option.val());
+
+				        // Set checked if the option was selected
+				        if ($option.attr('selected')) $radio.attr('checked', 'checked');
+
+				        // Insert radio before select box:
+						$select.before( $("<label />", {
+						  				append: [$radio, $option.text()] // include our $input and also some text description
+										}).attr('class', 'orientation inline') ).parent().removeClass('select-wrapper');
+						
+				    });
+
+//					// Przeładowanie (po pierwszym załadowaniu "pypków"), czyli przed ukryciem <select>
+//					if($select.css('display') == 'inline-block')
+//					{
+//						//						
+//					}
+					
+					// Ukrycie <select>
+					$select.hide();
+				});
+
+
+				// trigger select change
+				$('#kartaProduktu div.product_pole[rel=551] .overrideSelect').click(function() {
+					$('#kartaProduktu div.product_pole[rel=551] select[name="' + $(this).attr('name') + '"] option[value="' + $(this).attr('value') + '"]').prop('selected', true).change();
+				});
+
+				
+	
+	
+			/************************************************************************
+			/* GURARDA - włącznik dotykowy - info
+			/************************************************************************/
+	
+			$('#additions1401_9504').remove();
+			$('#additions1401_9503').remove();
+
+			$("#kartaProduktu select").each(function() {
+
+				if($(this).find("option:selected").val() == '9504')
+				{
+					$('#kartaProduktu .additions1401').after('<div id="additions1401_9504" style="font-size: 12px; color: #EC870E">Uwaga! W odległości 20 cm od włącznika bezdotykowego nie może znajdować się ściana lub żaden przedmiot (np. bateria umywalkowa, kabina itp.).</div>');
+				}
+				if($(this).find("option:selected").val() == '9503')
+				{
+					$('#kartaProduktu .additions1401').after('<div id="additions1401_9503" style="font-size: 12px; color: red">Uwaga! Włącznik dotykowy nie obsługuje maty grzewczej.</div>');
+					$('#kartaProduktu .additions1410').after('<div id="additions1410_9503" style="font-size: 12px; color: red">Uwaga! Włącznik dotykowy nie obsługuje maty grzewczej.</div>');
+				}
+
+			});
+			
+			/************************************************************************/
+	
+	
+	
+			/************************************************************************
+			/* GUARDA - lusterko powiększające - info
+			/************************************************************************/
+	
+			$('#additions1384_9987').remove();
+			$('#additions1384_9990').remove();
+			$('#additions1384_9992').remove();
+			$('#additions1384_9991').remove();
+
+			$("#kartaProduktu select").each(function() {
+
+				if($(this).find("option:selected").val() == '9987')
+				{
+					$('#kartaProduktu .additions1384').after('<div id="additions1384_9987" style="font-size: 12px; color: #EC870E">Uwaga! W przypadku luster pionowych węższych niż 70cm lusterko powiększające ze względów technicznych/montażowych nachodzi swoją powierzchnią na środek lustra.<br/><br/>Uwaga! Jeśli chcesz, aby lusterko zamontowane było w innym miejscu prosimy o dołączenie rysunku technicznego przy składaniu zamówienia.</div>');
+				}
+				if($(this).find("option:selected").val() == '9990')
+				{
+					$('#kartaProduktu .additions1384').after('<div id="additions1384_9990" style="font-size: 12px; color: #EC870E">Uwaga! W przypadku luster pionowych węższych niż 70cm lusterko powiększające ze względów technicznych/montażowych nachodzi swoją powierzchnią na środek lustra.<br/><br/>Uwaga! Jeśli chcesz, aby lusterko zamontowane było w innym miejscu prosimy o dołączenie rysunku technicznego przy składaniu zamówienia.</div>');
+				}
+				if($(this).find("option:selected").val() == '9992')
+				{
+					$('#kartaProduktu .additions1384').after('<div id="additions1384_9992" style="font-size: 12px; color: #EC870E">Uwaga! W przypadku luster pionowych węższych niż 70cm lusterko powiększające ze względów technicznych/montażowych nachodzi swoją powierzchnią na środek lustra.<br/><br/>Uwaga! Jeśli chcesz, aby lusterko zamontowane było w innym miejscu prosimy o dołączenie rysunku technicznego przy składaniu zamówienia.</div>');
+				}
+				if($(this).find("option:selected").val() == '9991')
+				{
+					$('#kartaProduktu .additions1384').after('<div id="additions1384_9991" style="font-size: 12px; color: #EC870E">Uwaga! W przypadku luster pionowych węższych niż 70cm lusterko powiększające ze względów technicznych/montażowych nachodzi swoją powierzchnią na środek lustra.<br/><br/>Uwaga! Jeśli chcesz, aby lusterko zamontowane było w innym miejscu prosimy o dołączenie rysunku technicznego przy składaniu zamówienia.</div>');
+				}
+
+			});
+			
+			/************************************************************************/
+
+
+
+			/************************************************************************
+			/* GUARDA - Dowolny kolor RAL/NCS
+			/************************************************************************/
+
+			$('#additions2403_10628').remove();
+
+			$("#kartaProduktu select").each(function() {
+
+				if($(this).find("option:selected").val() == '10628')
+				{
+					$('#kartaProduktu .additions2403').after('<div id="additions2403_10628" class="additionalDetailsInput"><div class="product_pole product__variant" style="margin-top: 1rem;"><div class="label"><span>Wpisz kolor RAL/NCS:</span></div><div class="field product__variant-select-wrapper"><div class="form-group"><input type="text" name="kolor_ral" value="' + (WHReadCookie('kolor_ral') == null ? '' : WHReadCookie('kolor_ral')) + '"></div></div></div></div>');
+				}
+
+			});
+			
+			/************************************************************************/
+
+		},
+        error: function(data)
+        {
+            $("#parameters").find('select:disabled').attr('disabled', '');
+			$("#additions").find('select:disabled').attr('disabled', '');
+			$("#fotolia-image").find('select:disabled').attr('disabled', '');
+
+            $('#quantity').html("");
+			$('.gotoweFormatyContainer').html('');
+        }
+	});
+}
+
+
+
+/**
+ * GUARDA
+ */
+
+function loadProductGuarda()
+{
+	$("#kartaProduktu .product_pole").addClass("product__variant").css("margin-top", "1rem");
+	$("#kartaProduktu .product_pole select").addClass("product__variant-select");
+	$("#kartaProduktu .product_pole .field").addClass("product__variant-select-wrapper");
+	$("#kartaProduktu .product_pole .field select").not(":hidden").parent().addClass("select-wrapper");
+
+
+	// Kolor taśmy LED
+	$('#kartaProduktu .additions1399 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7288" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	
+	// Rodzaj taśmy LED
+	$('#kartaProduktu .additions1742 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7289" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions1756 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7289" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	
+	// Rodzaj tafli lustra 
+	$('#kartaProduktu .additions2267 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7290" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	
+	// Włącznik
+	$('#kartaProduktu .additions1401 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7291" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions1410 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7291" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions1899 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7291" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2410 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7291" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Lusterko powiększające
+	$('#kartaProduktu .additions1384 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7292" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Mata grzewcza
+	$('#kartaProduktu .additions1400 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7293" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions1901 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7293" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Zegar LED
+	$('#kartaProduktu .additions1398 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7294" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Kolor RAL
+	$('#kartaProduktu .additions2403 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7295" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Rodzaj wykończenia
+	$('#kartaProduktu .additions2710 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7296" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2405 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7296" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Podświetlenie nocne LED
+	$('#kartaProduktu .additions2407 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7297" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Szuflada wewnętrzna
+	$('#kartaProduktu .additions2406 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7298" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2596 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7298" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2597 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7298" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Szuflada
+	$('#kartaProduktu .additions2404 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7299" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2509 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7299" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Otwór w blacie
+	$('#kartaProduktu .additions2591 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7300" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2592 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7300" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Wycięcie na syfon w szufladzie
+	$('#kartaProduktu .additions2593 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7301" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2594 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7301" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// System prowadnic
+	$('#kartaProduktu .additions2595 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7302" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+
+	// Korpus
+	$('#kartaProduktu .additions2402 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7303" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');
+	$('#kartaProduktu .additions2508 .product_pole[rel="1"] .label span').after('<small class="moreInfo"><a href="javascript:void(0)" data-href="index.php?mode=infopages&action=ajax&module=infopage&id=7303" class="fancyboxAjaxProdukt">zobacz więcej</a></small>');	 
+	
+	
+	$('#kartaProduktu .product_pole .moreInfo a').click(function() {
+		var href = $(this).attr('data-href')
+		console.log(href)
+		
+	    $.fancybox({
+	        href: href,
+	        "autoScale": 		false,
+	        "transitionIn":		"fade",
+	        "transitionOut": 	"fade",
+			"margin": 			[0, 0, 0, 0]
+	    });
+	})
+}
+
+
+
+// [OFF] Zamawiasz produkt indywidualny, brak możliwości zwrotu.
+$("select[name=gotoweFormaty]").live('change', function() {
+	$('.productIndividualInfo').hide();
+});
+
+
+// [ON] Zamawiasz produkt indywidualny, brak możliwości zwrotu.
+$("#kartaProduktu div.product_pole_kalkulator input").live('change', function() {
+	var width  = $("#kartaProduktu div.product_pole_kalkulator input[name=width]").val();
+	var height = $("#kartaProduktu div.product_pole_kalkulator input[name=height]").val();
+	var key    = width + '|' + height;
+
+
+	// Domyślnie SHOW
+	$('.productIndividualInfo').show();
+
+	// [HIDE] Jest gotowy format
+	$("select[name=gotoweFormaty] option").each(function() {
+		if($(this).val() == key) {
+			$('.productIndividualInfo').hide();
+		}
+	});
+
+
+
+});
+
+
+
+$("#kartaProduktu div.addToCart .product__add-to-cart").click(function() {
+	var url 	= $(this).attr('data-url');
+	var custom	= $('.additionalDetailsInput').find('input,select,textarea').serialize()
+
+	window.location = url + '?' + custom;
+	return false;
+})
+
+
+$("#additions input[name=kolor_ral]").live('change', function() {
+	var value = $(this).val()
+
+	WHCreateCookie('kolor_ral', value, 10);
+})
+
+
+
+// Zmiana orientacji POZIOM / PION
+$("#parameters input[name=orientation]").change(function() {
+	var orientation = $(this).val();
+
+	
+	// Pobranie WYMIARÓW
+	var width  = $("#kartaProduktu div.product_pole_kalkulator input[name=width]").val();
+	var height = $("#kartaProduktu div.product_pole_kalkulator input[name=height]").val();
+
+
+	// Zamiana wymiarów
+	$("#kartaProduktu div.product_pole_kalkulator input[name=width]").val(height);
+	$("#kartaProduktu div.product_pole_kalkulator input[name=height]").val(width);
+
+
+	// Zaznaczenie GOTOWEGO FORMATU
+	$("#kartaProduktu div.gotoweFormaty .button").removeClass('active');
+	$("#kartaProduktu div.gotoweFormaty .button[rel='" + height + "|" + width + "']").addClass('active');
+
+
+	setTimeout(function() {
+		loadCennik();
+	}, 250)
+})
+
+
+
+
+
+function WHCreateCookie(name, value, days) {
+    var date = new Date();
+    date.setTime(date.getTime() + (days*24*60*60*1000));
+    var expires = "; expires=" + date.toGMTString();
+	document.cookie = name+"="+value+expires+"; path=/";
+}
+function WHReadCookie(name) {
+	var nameEQ = name + "=";
+	var ca = document.cookie.split(';');
+	for(var i=0; i < ca.length; i++) {
+		var c = ca[i];
+		while (c.charAt(0) == ' ') c = c.substring(1, c.length);
+		if (c.indexOf(nameEQ) == 0) return c.substring(nameEQ.length, c.length);
+	}
+	return null;
+}
+
+
+		// Gotowe formaty [zmiana]
+		$("select[name=gotoweFormaty]").live('change', function() {
+
+			var wymiary = $(this).val();
+			var xy = wymiary.split('|');
+
+			$("input[name=width]").val(xy[0]);
+			$("input[name=height]").val(xy[1]);
+			
+			setTimeout(function() {
+				// $("input[name=height]").trigger('change');
+				loadCennik();
+			}, 250);
+
+		});
+
+
+		// Gotowe formaty [zaznaczanie]
+		$("div.gotoweFormaty .button").live('click', function() {
+
+			var wymiary = $(this).attr('rel');
+			var xy = wymiary.split('|');
+
+			$("input[name=width]").val(xy[0]);
+			$("input[name=height]").val(xy[1]);
+			
+			setTimeout(function() {
+				// $("input[name=height]").trigger('change');
+				loadCennik();
+				
+
+				// Pobranie WYMIARÓW
+				var banerX = $("#kartaProduktu div.product_pole_kalkulator input[name=width]").val();
+				var banerY = $("#kartaProduktu div.product_pole_kalkulator input[name=height]").val();
+
+				// Zaznaczenie GOTOWEGO FORMATU
+				$("#kartaProduktu div.gotoweFormaty .button").removeClass('active');
+				$("#kartaProduktu div.gotoweFormaty .button[rel='" + banerX + "|" + banerY + "']").addClass('active');
+			}, 250);
+
+		});
+
+
+							
+			
+			$('input[name="width"],input[name="height"],input[name="depth"]').click(function() {
+				$('input[name="width"]').css('color', '');
+				$('input[name="height"]').css('color', '');
+				$('input[name="depth"]').css('color', '');
+			})
+
+	</script>
+	<style type="text/css">
+	
+		@media print {
+
+			body {
+				font-family: Arial;
+				font-size: 75%;
+			}
+
+			div.top,
+			div.bottom,
+			div.footer,
+			footer,
+			#kartaProduktu div.left_box,
+			#kartaProduktu div.center_box,
+			#kartaProduktu div.right_box div.header,
+			#kartaProduktu div.addToCart {
+				display: none;
+			}
+
+		}
+
+
+		#kartaProduktu div.gotoweFormaty {
+			margin-bottom: 30px;
+		}
+		#kartaProduktu #quantity .product_table {
+			display: none;
+		}
+		#kartaProduktu div.czasDrukuBox div.description > small {
+			display: none;
+		}
+
+
+		#kartaProduktu div.product_pole[rel="521"],
+		#kartaProduktu div.product_pole[rel="551"] {
+			display: table;
+			width: 100%;
+			margin-top: -15px;
+		}
+
+		
+		
+						
+		#kartaProduktu .product_pole_kalkulator {
+			display: none;
+		}
+		
+		
+
+		#kartaProduktu .orientation {
+			cursor: pointer;
+		}
+		#kartaProduktu .product__price-amount s {
+			font-weight: 300;
+		}
+
+		#kartaProduktu .product_pole .moreInfo {
+			display: block;
+			padding-bottom: 10px;
+		}
+		#kartaProduktu .product_pole .moreInfo a {
+			font-size: 85%;
+		}
+	
+	</style>
+
+</main>
+
+<footer class="main-footer-placeholder">
+    <div class="main-footer">
+        <div class="main-footer__container container mobile-container">
+            <div class="main-footer__logo">
+                <img class="main-footer__image" src="template/sklepzlustrami/assets/img/logo-2.jpg" alt="Default alt" width="1400" height="793">
+            </div>
+            <div class="main-footer__sections">
+                <div class="main-footer__section main-footer__section--0">
+                    <ul class="main-footer__list main-footer__list--0 unstyle">
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="/">produkty </a>
+                        </li>
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="o-nas">o nas </a>
+                        </li>
+                       
+                        
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="kontakt">kontakt </a>
+                        </li>
+                    </ul>
+                    <ul class="main-footer__list main-footer__list--1 unstyle">
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="login/zaloguj">zaloguj </a>
+                        </li>
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="login/zarejestruj">zarejestruj się </a>
+                        </li>
+                    </ul>
+                    <ul class="main-footer__list main-footer__list--2 unstyle">
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="koszyk">koszyk </a>
+                        </li>
+                       
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="regulamin">regulamin </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="main-footer__section main-footer__section--1">
+                    <ul class="main-footer__list main-footer__list--0 unstyle">
+                        <li class="main-footer__list-elem">
+                            Zadzwoń 
+                        </li>
+                        <li class="main-footer__list-elem">
+                            Poniedziałek - Piątek 8:00 - 16:00 
+                        </li>
+                        <li class="main-footer__list-elem">
+                            tel. 509 011 267
+                        </li>
+                    </ul>
+                    <ul class="main-footer__list main-footer__list--1 unstyle">
+                        <li class="main-footer__list-elem">
+                            Napisz 
+                        </li>
+                        <li class="main-footer__list-elem">
+                            biuro@guarda.pl 
+                        </li>
+                    </ul>
+                </div>
+                <div class="main-footer__section main-footer__section--2">
+                    <ul class="main-footer__list main-footer__list--0 unstyle">
+                        <li class="main-footer__list-elem">
+                            Guarda Sp. z o.o.
+                        </li>
+                        <li class="main-footer__list-elem">
+                            Pieniężnego 14
+                        </li>
+                        <li class="main-footer__list-elem">
+                            10-003 Olsztyn
+                        </li>
+                        <li class="main-footer__list-elem">
+                            Nip 7393961302 
+                        </li>
+                    </ul>
+                    <ul class="main-footer__list main-footer__list--1 unstyle">
+                        <li class="main-footer__list-elem">
+                            Copyright 2025 by Guarda.pl 
+                        </li>
+                    </ul>
+                    <ul class="main-footer__list main-footer__list--2 unstyle">
+                        <li class="main-footer__list-elem">
+                            <a class="main-footer__link" href="http://nowysystem.pl/" rel="external">Realizacja: www.nowysystem.pl </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+		<div class="main-footer__container container mobile-container">
+			<div style="padding: 25px 0 0;">
+				
+									<a class="main-footer__link" href="produkty/szafki-lazienkowe-na-wymiar" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Szafki łazienkowe na wymiar</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-podswietlane-led" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra z podświetleniem LED</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-gladkie-bez-podswietlenia-led" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra bez podświetlenia LED</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-w-nieregularnych-ksztaltach" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra w nieregularnych kształtach</small>
+									</a>
+									<a class="main-footer__link" href="lustra-dekoracyjne-w-ramach" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra w ramach</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-kolorowe" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra kolorowe</small>
+									</a>
+									<a class="main-footer__link" href="lustra-do-salonu" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra do salonu</small>
+									</a>
+									<a class="main-footer__link" href="lustra-do-lazienki" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra do łazienki</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-do-przedpokoju-korytarza" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra do przedpokoju/korytarza</small>
+									</a>
+									<a class="main-footer__link" href="lustra-do-jadalni-nad-stol" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra do jadalni nad stół</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-do-sypialni" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra do sypialni</small>
+									</a>
+									<a class="main-footer__link" href="produkty/lustra-z-efektem-glebi" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Lustra z efektem głębi</small>
+									</a>
+									<a class="main-footer__link" href="wzornik-kolorow" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Wzornik kolorów luster i ram MDF</small>
+									</a>
+									<a class="main-footer__link" href="produkty/indywidualna-wycena-produktu" rel="dofollow" style="margin: 5px 15px 0 0;">
+										<small>Indywidualna wycena produktu</small>
+									</a>			
+			</div>
+		</div>
+    </div>
+</footer>
+
+<div id="ajaxLoader"></div>
+
+	
+	
+
+
+
+
+
+<script src="template/sklepzlustrami/assets/dependencies/jquery/3.6.0/jquery.min.js?1625583062"></script>
+
+<script src="js/jquery-migrate-1.0.0.js"></script>
+<script src="js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+<script src="https://code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+
+<script src="template/sklepzlustrami/assets/dependencies/splide/js/splide.min.js?1625583066"></script>
+<script src="template/sklepzlustrami/assets/dependencies/aos/js/aos.js?1625583061"></script>
+<script src="template/sklepzlustrami/assets/dependencies/lightbox/js/lightbox.min.js?1625583065"></script>
+<!-- ADDITIONALS -->
+<script src="template/sklepzlustrami/assets/js/index.min.js?1630404455"></script>
+<script src="template/sklepzlustrami/assets/js/main.js?1646057487"></script>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.min.js"></script>
+<script>
+	
+var lazyLazy = new LazyLoad({
+  elements_selector: ".lazy",
+});
+
+</script>
+
+
+</body>
+</html>
